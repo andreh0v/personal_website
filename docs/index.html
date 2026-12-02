@@ -4,59 +4,50 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fredrik-André Hov Bertelsen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header class="site-header">
-  <div class="inner">
-    <a class="site-title" href="index.html">Fredrik-André Hov Bertelsen<span>Economics &amp; Finance</span></a>
-    <nav class="site-nav">
-      <a href="index.html" class="active">Home</a>
-      <a href="portfolio.html">Portfolio</a>
-      <a href="academics.html">Academics</a>
-      <a href="experience.html">Experience</a>
-      <a href="projects.html">Code &amp; Projects</a>
-      <a href="reading.html">Reading</a>
+<body class="home">
+<main class="note">
+  <div class="note-head">
+    <span class="note-name">F.-A. HOV BERTELSEN</span>
+    <span>MSc Economic Analysis, NHH · Bergen</span>
+  </div>
+
+  <div class="note-grid">
+    <div>
+      <div class="note-k">Portfolio, 1y</div>
+      <div class="note-v note-big" id="note-return">–</div>
+
+      <div class="note-k">Largest positions</div>
+      <div class="note-v" id="note-top">–</div>
+
+      <div class="note-k">Currently optimising</div>
+      <div class="note-v">max E[grades] s.t. 40 ECTS, 1 GMAT, ≥ 7 h sleep</div>
+
+      <div class="note-k">Reading</div>
+      <div class="note-v" id="note-reading">–</div>
+
+      <div class="note-k">Contact</div>
+      <div class="note-v"><a href="https://www.linkedin.com/in/hovb" target="_blank" rel="noopener">linkedin.com/in/hovb</a></div>
+    </div>
+
+    <nav class="note-index" aria-label="Sections">
+      <div class="note-k">Index</div>
+      <a href="portfolio.html">portfolio</a>
+      <a href="academics.html">academics</a>
+      <a href="experience.html">experience</a>
+      <a href="projects.html">code</a>
+      <a href="reading.html">reading</a>
     </nav>
   </div>
-</header>
 
-<main>
-  <h1>Welcome</h1>
-  <p class="subtitle">I'm a master's student majoring in Economic Analysis at the Norwegian School of Economics (NHH),
-    building toward a career in investments. This site brings together a live view of my personal
-    portfolio, academic record, professional experience, code and current readings — have a look around.</p>
-
-  <div class="nav-cards">
-    <a class="nav-card" href="portfolio.html">
-      <div class="nav-card-title">Portfolio</div>
-      <div class="nav-card-desc">Live holdings, allocation, and return tracking — updated automatically on weekdays.</div>
-      <div class="nav-card-arrow">View →</div>
-    </a>
-    <a class="nav-card" href="academics.html">
-      <div class="nav-card-title">Academics</div>
-      <div class="nav-card-desc">Full course transcript from NHH and Østfold University of Applied Sciences.</div>
-      <div class="nav-card-arrow">View →</div>
-    </a>
-    <a class="nav-card" href="experience.html">
-      <div class="nav-card-title">Experience</div>
-      <div class="nav-card-desc">Education, study abroad, work experience, and skills.</div>
-      <div class="nav-card-arrow">View →</div>
-    </a>
-    <a class="nav-card" href="projects.html">
-      <div class="nav-card-title">Code &amp; Projects</div>
-      <div class="nav-card-desc">Public repositories, explorable file by file, straight from GitHub.</div>
-      <div class="nav-card-arrow">View →</div>
-    </a>
-    <a class="nav-card" href="reading.html">
-      <div class="nav-card-title">Reading</div>
-      <div class="nav-card-desc">Books I'm reading and have read, with a short takeaway from each.</div>
-      <div class="nav-card-arrow">View →</div>
-    </a>
-  </div>
+  <div class="note-foot" id="note-foot"></div>
 </main>
 
-<footer>Built with a daily GitHub Actions pipeline · data sourced from Nordnet exports and yfinance</footer>
-
+<script src="script.js"></script>
+<script>renderHomePage();</script>
 </body>
 </html>

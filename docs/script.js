@@ -62,6 +62,34 @@ async function fetchText(path) {
   return res.text();
 }
 
+// ---------- Home page ----------
+
+async function renderHomePage() {
+  const fmtSigned = (v) => `${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(1)}%`;
+  try {
+    const p = await fetchJSON("data/portfolio.json");
+    const oneYear = p.performance && p.performance.periods.find((x) => x.years === 1);
+    if (oneYear) {
+      const acwi = oneYear.benchmarks.find((b) => b.label.startsWith("MSCI ACWI"));
+      document.getElementById("note-return").innerHTML =
+        `${fmtSigned(oneYear.return_pct)}${acwi && acwi.return_pct !== null ? ` <small>vs ACWI ${fmtSigned(acwi.return_pct)}</small>` : ""}`;
+    }
+    const top = [...p.holdings].sort((a, b) => b.pct_of_portfolio - a.pct_of_portfolio).slice(0, 3);
+    document.getElementById("note-top").textContent =
+      top.map((h) => `${h.name} ${h.pct_of_portfolio.toFixed(1)}`).join(" · ");
+    document.getElementById("note-foot").textContent =
+      `Figures as of ${p.generated_at.slice(0, 10).split("-").reverse().join(".")} · weights in % of invested portfolio`;
+  } catch (e) { /* leave placeholders */ }
+  try {
+    const books = parseCSV(await fetchText("data/reading.csv"))
+      .filter((b) => (b.status || "").trim().toLowerCase() === "reading");
+    if (books.length) {
+      document.getElementById("note-reading").textContent =
+        books.map((b) => `${b.title.trim()}, ${b.author.trim()}`).join(" · ");
+    }
+  } catch (e) { /* leave placeholder */ }
+}
+
 // ---------- Code & Projects page ----------
 
 const GITHUB_USER = "andreh0v";
