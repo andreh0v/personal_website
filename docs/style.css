@@ -528,3 +528,34 @@ li.fold-item {
   font-size: 0.9rem;
   color: var(--ink-soft);
 }
+
+/* News (portfolio page) */
+.news-holding {
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  margin-bottom: 8px;
+  padding: 10px 16px;
+}
+
+.news-holding summary { cursor: pointer; }
+
+.news-count {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  margin-left: 8px;
+}
+
+.news-list {
+  margin: 10px 0 4px;
+  padding-left: 18px;
+  font-size: 0.9rem;
+}
+
+.news-list li { margin-bottom: 6px; }
+
+.news-meta {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+}

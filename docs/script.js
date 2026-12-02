@@ -168,9 +168,28 @@ async function renderProjectsPage() {
   }
 }
 
+
+async function renderNews() {
+  const root = document.getElementById("news-root");
+  if (!root) return;
+  let data;
+  try { data = await fetchJSON("data/news.json"); } catch (e) { return; }
+  const fmtDate = (iso) => iso.split("-").reverse().join(".");
+  root.innerHTML = data.holdings.map((h) => `
+    <details class="news-holding">
+      <summary><strong>${escapeHtml(h.name)}</strong>
+        <span class="news-count">${h.items.length ? `${h.items.length} headline${h.items.length === 1 ? "" : "s"}` : "no recent news"}</span>
+        ${h.material ? '<span class="badge">material</span>' : ""}</summary>
+      <ul class="news-list">${h.items.map((i) => `
+        <li>${i.material ? '<span class="badge">material</span> ' : ""}<a href="${escapeHtml(i.link)}" target="_blank" rel="noopener">${escapeHtml(i.title)}</a>
+          <span class="news-meta">${escapeHtml(i.source)} · ${fmtDate(i.published)}</span></li>`).join("")}</ul>
+    </details>`).join("");
+}
+
 // ---------- Portfolio page ----------
 
 async function renderPortfolioPage() {
+  renderNews();
   const portfolio = await fetchJSON("data/portfolio.json");
   const history = await fetchJSON("data/history.json");
 
