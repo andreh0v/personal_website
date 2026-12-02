@@ -1,28 +1,27 @@
 {
-  "generated_at": "2026-12-02T08:36:22.229001+00:00",
+  "generated_at": "2026-12-02T08:46:13.254498+00:00",
   "composition": [
     {
       "label": "KLP AksjeGlobal Indeks P",
-      "pct": 24.44,
+      "pct": 23.62,
       "kind": "fund"
     },
     {
       "label": "BSU",
-      "pct": 14.54,
+      "pct": 14.06,
       "kind": "cash"
     },
     {
       "label": "Nordnet Teknologi Indeks NOK",
-      "pct": 10.26,
+      "pct": 9.92,
       "kind": "fund"
     },
     {
       "label": "Other stocks (each under 2%)",
-      "pct": 8.86,
+      "pct": 8.19,
       "kind": "group",
       "members": [
         "Aker",
-        "Alphabet A",
         "DNB Bank",
         "Dolphin Drilling",
         "Europris",
@@ -36,22 +35,22 @@
     },
     {
       "label": "Amazon.com",
-      "pct": 7.87,
+      "pct": 7.61,
       "kind": "exchange_traded"
     },
     {
       "label": "Visa",
-      "pct": 4.9,
+      "pct": 4.74,
       "kind": "exchange_traded"
     },
     {
       "label": "ASML Holding",
-      "pct": 4.56,
+      "pct": 4.43,
       "kind": "exchange_traded"
     },
     {
       "label": "High yield funds",
-      "pct": 4.32,
+      "pct": 4.18,
       "kind": "group",
       "members": [
         "Fondsfinans High Yield B",
@@ -62,37 +61,42 @@
     },
     {
       "label": "Kredittbanken sparekonto",
-      "pct": 4.24,
+      "pct": 4.1,
       "kind": "cash"
     },
     {
+      "label": "Alphabet A",
+      "pct": 3.68,
+      "kind": "exchange_traded"
+    },
+    {
       "label": "Fondsfinans Utbytte B",
-      "pct": 3.29,
+      "pct": 3.18,
       "kind": "fund"
     },
     {
       "label": "Nordnet Global Indeks 125 NOK",
-      "pct": 2.95,
+      "pct": 2.86,
       "kind": "fund"
     },
     {
       "label": "KLP AksjeEuropa Indeks N",
-      "pct": 2.57,
+      "pct": 2.48,
       "kind": "fund"
     },
     {
       "label": "Mastercard",
-      "pct": 2.29,
+      "pct": 2.21,
       "kind": "exchange_traded"
     },
     {
       "label": "Microsoft",
-      "pct": 2.19,
+      "pct": 2.12,
       "kind": "exchange_traded"
     },
     {
       "label": "Dividend funds (each under 2%)",
-      "pct": 1.73,
+      "pct": 1.67,
       "kind": "group",
       "members": [
         "Fondsfinans Norden Utbytte B",
@@ -101,7 +105,7 @@
     },
     {
       "label": "Uninvested cash (Nordnet accounts)",
-      "pct": 0.98,
+      "pct": 0.95,
       "kind": "cash"
     }
   ],
@@ -118,7 +122,7 @@
       "name": "Amazon.com",
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 9.81,
+      "pct_of_portfolio": 9.41,
       "unrealized_gain_pct": 17.68,
       "as_of": null
     },
@@ -126,15 +130,23 @@
       "name": "Visa",
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 6.11,
+      "pct_of_portfolio": 5.86,
       "unrealized_gain_pct": 32.37,
+      "as_of": null
+    },
+    {
+      "name": "Alphabet A",
+      "type": "exchange_traded",
+      "account": "Aksje- og fondskonto",
+      "pct_of_portfolio": 4.55,
+      "unrealized_gain_pct": 83.08,
       "as_of": null
     },
     {
       "name": "Mastercard",
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 2.85,
+      "pct_of_portfolio": 2.74,
       "unrealized_gain_pct": 24.77,
       "as_of": null
     },
@@ -142,7 +154,7 @@
       "name": "Microsoft",
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 2.73,
+      "pct_of_portfolio": 2.62,
       "unrealized_gain_pct": 19.0,
       "as_of": null
     },
@@ -150,87 +162,79 @@
       "name": "Dolphin Drilling",
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 1.33,
-      "unrealized_gain_pct": 16.07,
-      "as_of": null
-    },
-    {
-      "name": "Alphabet A",
-      "type": "exchange_traded",
-      "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 0.48,
-      "unrealized_gain_pct": -81.31,
+      "pct_of_portfolio": 1.28,
+      "unrealized_gain_pct": 16.59,
       "as_of": null
     },
     {
       "name": "ASML Holding",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 5.68,
-      "unrealized_gain_pct": 68.42,
+      "pct_of_portfolio": 5.48,
+      "unrealized_gain_pct": 69.54,
       "as_of": null
     },
     {
       "name": "Protector Forsikring",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 1.75,
-      "unrealized_gain_pct": 3.72,
+      "pct_of_portfolio": 1.68,
+      "unrealized_gain_pct": 3.6,
       "as_of": null
     },
     {
       "name": "Norbit",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 1.67,
-      "unrealized_gain_pct": -2.21,
+      "pct_of_portfolio": 1.61,
+      "unrealized_gain_pct": -2.1,
       "as_of": null
     },
     {
       "name": "Kongsberg Gruppen",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 1.63,
-      "unrealized_gain_pct": 19.5,
+      "pct_of_portfolio": 1.56,
+      "unrealized_gain_pct": 19.27,
       "as_of": null
     },
     {
       "name": "V\u00e5r Energi",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 1.11,
-      "unrealized_gain_pct": 36.45,
+      "pct_of_portfolio": 1.06,
+      "unrealized_gain_pct": 36.06,
       "as_of": null
     },
     {
       "name": "Mowi",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 1.09,
-      "unrealized_gain_pct": 19.35,
+      "pct_of_portfolio": 1.05,
+      "unrealized_gain_pct": 19.56,
       "as_of": null
     },
     {
       "name": "DNB Bank",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 0.87,
-      "unrealized_gain_pct": 14.75,
+      "pct_of_portfolio": 0.83,
+      "unrealized_gain_pct": 14.54,
       "as_of": null
     },
     {
       "name": "Nordea",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 0.54,
-      "unrealized_gain_pct": 12.5,
+      "pct_of_portfolio": 0.51,
+      "unrealized_gain_pct": 12.81,
       "as_of": null
     },
     {
       "name": "Aker",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 0.31,
+      "pct_of_portfolio": 0.3,
       "unrealized_gain_pct": 43.1,
       "as_of": null
     },
@@ -238,15 +242,15 @@
       "name": "Europris",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 0.26,
-      "unrealized_gain_pct": 16.05,
+      "pct_of_portfolio": 0.25,
+      "unrealized_gain_pct": 16.19,
       "as_of": null
     },
     {
       "name": "Nordnet Teknologi Indeks NOK",
       "type": "fund",
       "account": "Fondskonto",
-      "pct_of_portfolio": 12.79,
+      "pct_of_portfolio": 12.26,
       "unrealized_gain_pct": 19.54,
       "as_of": "2026-11-22"
     },
@@ -254,7 +258,7 @@
       "name": "Fondsfinans Utbytte B",
       "type": "fund",
       "account": "Fondskonto",
-      "pct_of_portfolio": 4.09,
+      "pct_of_portfolio": 3.93,
       "unrealized_gain_pct": 48.9,
       "as_of": "2026-11-22"
     },
@@ -262,7 +266,7 @@
       "name": "KLP AksjeEuropa Indeks N",
       "type": "fund",
       "account": "Fondskonto",
-      "pct_of_portfolio": 3.2,
+      "pct_of_portfolio": 3.07,
       "unrealized_gain_pct": 7.8,
       "as_of": "2026-11-22"
     },
@@ -270,7 +274,7 @@
       "name": "Heimdal Utbytte N",
       "type": "fund",
       "account": "Fondskonto",
-      "pct_of_portfolio": 1.46,
+      "pct_of_portfolio": 1.4,
       "unrealized_gain_pct": 4.2,
       "as_of": "2026-11-22"
     },
@@ -278,7 +282,7 @@
       "name": "Fondsfinans Norden Utbytte B",
       "type": "fund",
       "account": "Fondskonto",
-      "pct_of_portfolio": 0.7,
+      "pct_of_portfolio": 0.67,
       "unrealized_gain_pct": -6.26,
       "as_of": "2026-11-22"
     },
@@ -286,7 +290,7 @@
       "name": "Fondsfinans High Yield B",
       "type": "fund",
       "account": "H\u00f8yrentekonto",
-      "pct_of_portfolio": 2.09,
+      "pct_of_portfolio": 2.0,
       "unrealized_gain_pct": 3.5,
       "as_of": "2026-11-22"
     },
@@ -294,7 +298,7 @@
       "name": "Heimdal H\u00f8yrente N",
       "type": "fund",
       "account": "H\u00f8yrentekonto",
-      "pct_of_portfolio": 2.06,
+      "pct_of_portfolio": 1.97,
       "unrealized_gain_pct": -2.25,
       "as_of": "2026-11-22"
     },
@@ -302,7 +306,7 @@
       "name": "Landkreditt H\u00f8yrente N",
       "type": "fund",
       "account": "H\u00f8yrentekonto",
-      "pct_of_portfolio": 1.03,
+      "pct_of_portfolio": 0.99,
       "unrealized_gain_pct": 2.6,
       "as_of": "2026-11-22"
     },
@@ -310,7 +314,7 @@
       "name": "Storebrand Nordic High Yield N",
       "type": "fund",
       "account": "H\u00f8yrentekonto",
-      "pct_of_portfolio": 0.22,
+      "pct_of_portfolio": 0.21,
       "unrealized_gain_pct": 5.8,
       "as_of": "2026-11-22"
     },
@@ -318,7 +322,7 @@
       "name": "Nordnet Global Indeks 125 NOK",
       "type": "fund",
       "account": "IPS",
-      "pct_of_portfolio": 3.68,
+      "pct_of_portfolio": 3.53,
       "unrealized_gain_pct": -1.46,
       "as_of": "2026-11-22"
     },
@@ -326,7 +330,7 @@
       "name": "KLP AksjeGlobal Indeks P",
       "type": "fund",
       "account": "DNB",
-      "pct_of_portfolio": 30.46,
+      "pct_of_portfolio": 29.2,
       "unrealized_gain_pct": 1.83,
       "as_of": "2026-10-16"
     }
@@ -386,65 +390,78 @@
         "ticker": "KOG.OL",
         "name": "Kongsberg Gruppen",
         "realized_return_pct": 81.01,
-        "period_held": "Held 10 mo"
+        "still_held": true,
+        "period_held": "Held 10 mo",
+        "pct_of_position_sold": 32
       },
       {
         "ticker": "AAPL",
         "name": "Apple",
         "realized_return_pct": 44.09,
+        "still_held": false,
         "period_held": "Held 1 yr 10 mo"
       },
       {
         "ticker": "VAR.OL",
         "name": "V\u00e5r Energi",
         "realized_return_pct": 42.38,
-        "period_held": "Held 2 yr 3 mo"
+        "still_held": true,
+        "period_held": "Held 2 yr 3 mo",
+        "pct_of_position_sold": 49
       },
       {
         "ticker": "V",
         "name": "Visa",
         "realized_return_pct": 19.41,
-        "period_held": "Held 1 yr 7 mo"
+        "still_held": true,
+        "period_held": "Held 1 yr 7 mo",
+        "pct_of_position_sold": 16
       },
       {
         "ticker": "SATS.OL",
         "name": "SATS",
         "realized_return_pct": 16.85,
+        "still_held": false,
         "period_held": "Held 8 mo"
       },
       {
         "ticker": "AKRBP.OL",
         "name": "Aker BP",
         "realized_return_pct": 9.24,
+        "still_held": false,
         "period_held": "Held 1 yr 3 mo"
       },
       {
         "ticker": "CP",
         "name": "Canadian Pacific Kansas City",
         "realized_return_pct": -2.24,
+        "still_held": false,
         "period_held": "Held 2 yr 3 mo"
       },
       {
         "ticker": "EQNR.OL",
         "name": "Equinor",
         "realized_return_pct": -11.5,
+        "still_held": false,
         "period_held": "Held 2 yr 7 mo"
       },
       {
         "ticker": "MC.PA",
         "name": "Lvmh Moet Hennessy Louis Vuitton SE",
         "realized_return_pct": -20.36,
+        "still_held": false,
         "period_held": "Held 2 yr 6 mo"
       },
       {
         "ticker": "NOVO-B.CO",
         "name": "Novo Nordisk B",
         "realized_return_pct": -51.87,
+        "still_held": false,
         "period_held": "Held 3 yr"
       }
     ]
   },
-  "blended_unrealized_return_pct": 10.68,
+  "blended_unrealized_return_pct": 15.44,
   "performance": {
     "as_of": "2026-11-22",
     "source": "Nordnet portfolio report (time-weighted)",

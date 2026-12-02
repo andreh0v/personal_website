@@ -335,6 +335,7 @@ async function renderPortfolioPage() {
       <div class="label">${escapeHtml(r.name)}</div>
       <div class="value ${gainClass(r.realized_return_pct)}" style="font-size:1.15rem;">${fmtPct(r.realized_return_pct)}</div>
       ${r.period_held ? `<div class="section-note" style="margin:4px 0 0;">${escapeHtml(r.period_held)}</div>` : ""}
+      ${r.still_held ? `<div class="section-note" style="margin:2px 0 0;">Still in portfolio · ${r.pct_of_position_sold}% of position sold</div>` : ""}
     </div>
   `).join("") || '<div class="summary-cell"><div class="label">No realized sales yet</div></div>';
 }
