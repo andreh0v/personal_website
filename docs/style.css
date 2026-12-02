@@ -565,7 +565,7 @@ body.home { background: var(--paper); }
 
 .note {
   max-width: 760px;
-  margin: 72px auto;
+  margin: 48px auto;
   padding: 28px 32px;
   background: var(--paper-raised);
   border: 1px solid var(--line);

@@ -75,8 +75,8 @@ async function renderHomePage() {
         `${fmtSigned(oneYear.return_pct)}${acwi && acwi.return_pct !== null ? ` <small>vs ACWI ${fmtSigned(acwi.return_pct)}</small>` : ""}`;
     }
     const top = [...p.holdings].sort((a, b) => b.pct_of_portfolio - a.pct_of_portfolio).slice(0, 3);
-    document.getElementById("note-top").textContent =
-      top.map((h) => `${h.name} ${h.pct_of_portfolio.toFixed(1)}`).join(" · ");
+    document.getElementById("note-top").innerHTML =
+      top.map((h) => `- ${escapeHtml(h.name)} ${h.pct_of_portfolio.toFixed(1)}%`).join("<br>");
     document.getElementById("note-foot").textContent =
       `Figures as of ${p.generated_at.slice(0, 10).split("-").reverse().join(".")} · weights in % of invested portfolio`;
   } catch (e) { /* leave placeholders */ }
