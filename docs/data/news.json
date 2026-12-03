@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:10:44.068731+00:00",
+  "generated_at": "2026-12-03T21:08:43.736268+00:00",
   "max_age_days": 21,
   "holdings": [
     {
@@ -26,17 +26,31 @@
       "name": "Alphabet A",
       "items": [
         {
-          "title": "Deutsche Bank doubles down on SpaceX as Google eyes more compute",
-          "link": "https://www.thestreet.com/investing/stocks/deutsche-bank-doubles-down-on-spacex-as-google-eyes-more-compute?.tsrc=rss",
+          "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
+          "link": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "material": false
         },
         {
-          "title": "Chamath on Anthropic’s $104 Billion Loss: “Essentially, Ant Was Profitable.” Here’s What That Means for Amazon and Alphabet",
-          "link": "https://www.tikr.com/blog/chamath-on-anthropics-104-billion-loss-essentially-ant-was-profitable-heres-what-that-means-for-amazon-and-alphabet?ref=yahoofinance&tlnk=yf-261201-gq492jfr&.tsrc=rss",
+          "title": "EXCLUSIVE: Will AI Kill Entry-Level Jobs? Google and Cognizant Make Their Case as Experts Warn of a Hiring Shake-Up",
+          "link": "https://finance.yahoo.com/technology/ai/articles/exclusive-ai-kill-entry-level-190005793.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-01",
+          "published": "2026-12-03",
+          "material": false
+        },
+        {
+          "title": "Google Undercuts OpenAI and Elon Musk's SpaceXAI With Faster, Cheaper Voice AI",
+          "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63849044/google-voice-ai-openai-spacexai?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-03",
+          "material": false
+        },
+        {
+          "title": "Nvidia at $145 or Alphabet at $285: Which AI Stock Could Turn $1,000 Into More Money by 2036?",
+          "link": "https://www.fool.com/investing/2026/12/03/nvidia-at-usd145-or-alphabet-at-usd285-which-ai-stock-could-turn-usd1-000-into-more-money-by-2036/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-03",
           "material": false
         }
       ],
@@ -46,24 +60,38 @@
       "name": "Amazon.com",
       "items": [
         {
-          "title": "Amazon.com, Inc. Announces Pricing of $13 Billion 0.75% Convertible Senior Notes",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-inc-announces-pricing-033800448.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-02",
+          "title": "Amazon banning AI toys that discuss dangerous and inappropriate topics with children (AMZN:NASDAQ)",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkRUYmExcC1hYjhXblloR0c4WTVJNmdDVVNSVFhrTEVXdGxkSng0VnlEZmVzYU5UWTdYZGVzWlZKVThwV1RtUTlCaGg0VUJwNmhwMXNPM0YteEdweGhwU2NELWduR19oLVh2YUtLWU9aS3FWbmFodlExVUN2RWVudnJpOUNRd2NyTkloc0ZsbWhfNmotNlp1YVRhUzJnU1hDLXp3Z056XzZkQzl0TU9fYUx5cDNMTDhBU3pnMThfVQ?oc=5",
+          "source": "Seeking Alpha",
+          "published": "2026-12-03",
           "material": false
         },
         {
-          "title": "Amazon.com Unveils Ergo AI Model and Agent Security Tools at AWS re:Invent",
-          "link": "https://www.marketbeat.com/instant-alerts/event-amazoncom-unveils-ergo-ai-model-and-agent-security-tools-at-aws-re-invent-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-02",
+          "title": "Form 4 Amazon.com Inc For: 3 December",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ2taNlhyWklSckZKWDllNkdGZ1JoaHdmUlp2eHN5ZVIwclZlT0RKa2NfOG5xZlp5WDBYZ1hlaDF5bjBxNEo0WFZmMnJzT3ZwTnc1TnJnOHByQ3k3RnFiUThJZW9zdU5FWU9aZzhhY3ZFU3dnb3FvRGFhdWFPWi1heGxyMF9qXzloeDhYSWJTcDhBLThHTmhrTWFYWDU?oc=5",
+          "source": "Investing.com Canada",
+          "published": "2026-12-03",
           "material": false
         },
         {
-          "title": "Amazon.com Launches Trainium3SR Chip Package, Unveils Ergo Open-Weight Model At re:Invent",
-          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-launches-trainium3sr-chip-003402456.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-02",
+          "title": "Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52VmlnWW8wU2RIQTdZRHNkNlhzSXhpMHUwd29BNmZIV0x2R0pUYkN3SjhldXZIeW5xQTh6UkxienZKWHpwMExhaXZwYXZHM3dBUmc?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "2026-12-03",
+          "material": false
+        },
+        {
+          "title": "How Amazon.com Stacks Up Against MercadoLibre And eBay, And The Rest Of The Broadline Retail Sector.",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkRFWU52RWdnaUJoRmkzeDJJVVpMM29SczNXbHR0dUNsbDZudGdlZzQ4c2xra183Z3k5RmVhQVpaaFZtMGhtVF9aRnM5akR5dkNxY2dUYThCM0YtLUU2b2tsanZwV0gwWDh3NjI0OGlPcW9QT3pKLThIaXk4cUtLTnJSZkpjY0tCaVJZVWxYeXgyY0kzeVRBTDVTa3V0RTJQblEyeHNjcEgtWVFKWXpwclB1ek1iOV8tV3lOX3hwc0NMTXU4V0t3dTBmQ1BoSjkxLUQ4OGdvWFRsUQ?oc=5",
+          "source": "Benzinga",
+          "published": "2026-12-03",
+          "material": false
+        },
+        {
+          "title": "President Capital Adjusts Price Target on Amazon.com to $311 From $406",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT1lGUmhiaTR5M3ltNWZTSFB1aHlMZlVnSDczYjVibTFqYkF3YXFfbDBlZUVFY2lVT1BBNGVqVUdlTWdzUDVJUXRzUU5RWnppR1otdVJHQzNfdzM3alVoMlZyZ2JEa2ZlOXR2Y09DN1g2ZFZUeDVOcVN4c2xQMzdNUTJDdEVJdWU1Z2JNNU1sdGs2MXRlRllDdUdCc0FDcWM4Ui1JbEN4aTJHdmJlaGtHYTY2ZEFOZldIbTZQdXNB?oc=5",
+          "source": "www.marketscreener.com",
+          "published": "2026-12-03",
           "material": false
         }
       ],
@@ -73,38 +101,38 @@
       "name": "ASML Holding",
       "items": [
         {
-          "title": "Apple vs. ASML Holding: Apple Generates More Than 10 Times ASML's Revenue. But Which Tech Giant Is Growing Faster?",
-          "link": "https://www.fool.com/coverage/charts/2026/12/01/apple-vs-asml-holding-apple-generates-more-than-10-times-asml-s-revenue-but-which-tech-giant-is-growing-faster/?.tsrc=rss",
+          "title": "Update: Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
+          "link": "https://finance.yahoo.com/economy/policy/articles/market-chatter-asml-apos-china-143551756.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-01",
+          "published": "2026-12-03",
           "material": false
         },
         {
-          "title": "TSMC vs ASML: which chip stock offers better value",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/tsmc-vs-asml-chip-stock-210104801.html?.tsrc=rss",
+          "title": "Semiconductor Lithography Systems Refurbishment Market - Global Forecast 2026-2032: Growth from $3.95 Billion (2026) to $6.84 Billion by 2032, Profiling ASML, Canon, Nikon, Carl Zeiss SMT & Other Key Players",
+          "link": "https://finance.yahoo.com/technology/articles/semiconductor-lithography-systems-refurbishment-market-141300398.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-01",
+          "published": "2026-12-03",
           "material": false
         },
         {
-          "title": "ASML Holding (ENXTAM:ASML) Could See A 10% Revenue Hit By 2028",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-enxtam-asml-could-191343436.html?.tsrc=rss",
+          "title": "Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-asml-apos-china-112726181.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-01",
+          "published": "2026-12-03",
           "material": false
         },
         {
-          "title": "ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/01/asml-vs-taiwan-semiconductor-which-chip-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+          "title": "ASML Holding (NasdaqGS:ASML) After Micron Capex Buzz And The Valuation Debate",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-nasdaqgs-asml-micron-061154140.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-01",
+          "published": "2026-12-03",
           "material": false
         },
         {
-          "title": "ASML Holding (ASML): Can Its EUV Monopoly and Advanced Chip Demand Extend Its Growth Runway?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-euv-monopoly-181523375.html?.tsrc=rss",
+          "title": "Is ASML Holding (NasdaqGS:ASML) Getting Too Rich On Cash Flow?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-nasdaqgs-asml-getting-011146755.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-01",
+          "published": "2026-12-03",
           "material": false
         }
       ],
@@ -174,6 +202,20 @@
       "name": "Kongsberg Gruppen",
       "items": [
         {
+          "title": "Kongsberg Gruppen Stock And 2 Defense Shares With Direct Maritime Security Exposure",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/kongsberg-gruppen-stock-2-defense-162336581.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-03",
+          "material": false
+        },
+        {
+          "title": "Is Kongsberg Gruppen (OB:KOG) Priced For Too Much Earnings Optimism?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/kongsberg-gruppen-ob-kog-priced-043456401.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-03",
+          "material": false
+        },
+        {
           "title": "Kongsberg Gruppen And 2 Other Autonomous Vehicle Stocks",
           "link": "https://finance.yahoo.com/technology/ai/articles/kongsberg-gruppen-2-other-autonomous-171549361.html?.tsrc=rss",
           "source": "Yahoo Finance",
@@ -186,13 +228,6 @@
           "source": "Oslo Børs Newsweb",
           "published": "2026-11-13",
           "material": false
-        },
-        {
-          "title": "Global Intelligent Unmanned Underwater Navigation System Market Forecast to 2035 | Secure AI Autonomy Gains with Kongsberg, Northrop Grumman, Lockheed Martin and Thales",
-          "link": "https://finance.yahoo.com/technology/articles/global-intelligent-unmanned-underwater-navigation-143000981.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-11-11",
-          "material": false
         }
       ],
       "material": false
@@ -201,79 +236,79 @@
       "name": "Mastercard",
       "items": [
         {
-          "title": "Mastercard Sees Healthy Q4 Spending, but Stronger Dollar Adds Revenue Headwind",
-          "link": "https://www.marketbeat.com/instant-alerts/event-mastercard-sees-healthy-q4-spending-but-stronger-dollar-adds-revenue-headwind-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+          "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-02",
-          "material": true
-        },
-        {
-          "title": "PSR tightens oversight of Mastercard and Visa’s UK card operations",
-          "link": "https://www.electronicpaymentsinternational.com/news/psr-tightens-oversight-mastercard-visa-card-operations/?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "material": false
         },
         {
-          "title": "Mastercard vs. Bank of America: Which Business Model Holds Up Better in a Recession?",
-          "link": "https://www.fool.com/investing/2026/12/01/mastercard-vs-bank-of-america-which-business-model-holds-up-better-in-a-recession/?.tsrc=rss",
+          "title": "Mastercard Stock And Payment Rivals Facing The Next Security Reset",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stock-payment-rivals-facing-131130844.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "material": false
         },
         {
-          "title": "Exclusive: Mastercard's CEO Says AI Has Started a Fraud Arms Race",
-          "link": "https://www.fool.com/investing/2026/12/01/exclusive-mastercard-s-ceo-says-ai-has-started-a-fraud-arms-race/?.tsrc=rss",
+          "title": "Is Trending Stock Mastercard Incorporated (MA) a Buy Now?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-mastercard-incorporated-ma-130004599.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-01",
+          "published": "2026-12-03",
           "material": false
         },
         {
-          "title": "Mastercard Board of Directors Announces Quarterly Dividend and $16 Billion Share Repurchase Program",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-board-directors-announces-quarterly-214500483.html?.tsrc=rss",
+          "title": "What Was Mastercard Telling You Before Its Stock Ran?",
+          "link": "https://www.trefis.com/stock/ma/articles/630978/what-was-mastercard-telling-you-before-its-stock-ran/2026-12-03?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-01",
-          "material": true
+          "published": "2026-12-03",
+          "material": false
+        },
+        {
+          "title": "PhotonPay to Introduce Seven-Day Settlement Capability Through Mastercard Fast Funds",
+          "link": "https://finance.yahoo.com/markets/currencies/articles/photonpay-introduce-seven-day-settlement-072400274.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-03",
+          "material": false
         }
       ],
-      "material": true
+      "material": false
     },
     {
       "name": "Microsoft",
       "items": [
         {
-          "title": "Satya Nadella’s Microsoft Offered 60,000 Employees a Buyout. A 57-Year-Old Who Takes It Could Owe $9,000 for Rolling Her $1 Million 401(k) Into an IRA",
-          "link": "https://247wallst.com/investing/2026/12/01/satya-nadellas-microsoft-offered-60000-employees-a-buyout-a-57-year-old-who-takes-it-could-owe-9000-for-rolling-her-1-million-401k-into-an-ira/?.tsrc=rss",
+          "title": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
+          "link": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q&.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "material": false
         },
         {
-          "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
-          "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html?.tsrc=rss",
+          "title": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer",
+          "link": "https://www.customerexperiencedive.com/news/qualtrics-appoints-former-microsoft-amazon-executive-chief-customer-office/876322/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "material": false
         },
         {
-          "title": "Soprano Expands Microsoft Entra MFA Support with Launch of Bring Your Own Telephony",
-          "link": "https://finance.yahoo.com/technology/articles/soprano-expands-microsoft-entra-mfa-000700650.html?.tsrc=rss",
+          "title": "Microsoft faces a critical December 9 deadline",
+          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-faces-critical-december-9-180219477.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-02",
+          "published": "2026-12-03",
           "material": false
         },
         {
-          "title": "Microsoft Stock Is Now Down for 2026. Here's Where I Stand on It.",
-          "link": "https://www.fool.com/investing/2026/12/01/microsoft-stock-is-now-down-for-2026-here-s-where-i-stand-on-it/?.tsrc=rss",
+          "title": "ADL and JLens Welcome ISS and Glass Lewis Recommendations That Microsoft Shareholders Vote AGAINST Two Israel-Related Human Rights Reporting Proposals at Annual Meeting",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/adl-jlens-welcome-iss-glass-170000260.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-01",
+          "published": "2026-12-03",
           "material": false
         },
         {
-          "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-          "link": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
+          "title": "Microsoft vs. Oracle: Which Technology Stock Is a Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/03/microsoft-vs-oracle-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-01",
+          "published": "2026-12-03",
           "material": false
         }
       ],
@@ -281,15 +316,7 @@
     },
     {
       "name": "Mowi",
-      "items": [
-        {
-          "title": "What Mowi (OB:MOWI)'s Strong Earnings Means For Shareholders",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mowi-ob-mowi-strong-earnings-161119179.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-11-11",
-          "material": false
-        }
-      ],
+      "items": [],
       "material": false
     },
     {
@@ -315,23 +342,9 @@
           "source": "Yahoo Finance",
           "published": "2026-11-12",
           "material": false
-        },
-        {
-          "title": "Norbit ASA (NBITF) (Q3 2026) Earnings Call Highlights: Record Revenue and Strong Defense Momentum",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/norbit-asa-nbitf-q3-2026-150542374.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-11-12",
-          "material": true
-        },
-        {
-          "title": "Key information relating to the cash dividend to be paid by NORBIT ASA",
-          "link": "https://newsweb.oslobors.no/message/686282",
-          "source": "Oslo Børs Newsweb",
-          "published": "2026-11-12",
-          "material": true
         }
       ],
-      "material": true
+      "material": false
     },
     {
       "name": "Nordea",
@@ -341,6 +354,13 @@
     {
       "name": "Protector Forsikring",
       "items": [
+        {
+          "title": "Ny rente",
+          "link": "https://newsweb.oslobors.no/message/688151",
+          "source": "Oslo Børs Newsweb",
+          "published": "2026-12-03",
+          "material": false
+        },
         {
           "title": "Mandatory notification of trade - Protector Forsikring ASA",
           "link": "https://newsweb.oslobors.no/message/687927",
@@ -362,58 +382,65 @@
       "name": "Visa",
       "items": [
         {
-          "title": "PSR tightens oversight of Mastercard and Visa’s UK card operations",
-          "link": "https://www.electronicpaymentsinternational.com/news/psr-tightens-oversight-mastercard-visa-card-operations/?.tsrc=rss",
+          "title": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
+          "link": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-03",
+          "material": false
+        },
+        {
+          "title": "Bruno Mars Takes Pinky Ring on Tour: Visa Infinite Cardholders Have a Way in",
+          "link": "https://finance.yahoo.com/media-advertising/articles/bruno-mars-takes-pinky-ring-170000105.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-03",
+          "material": false
+        },
+        {
+          "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-03",
+          "material": false
+        },
+        {
+          "title": "Everli and Visa announce exclusive partnership to power every order, as Visa showcases Everli as its model for marketplace payments",
+          "link": "https://finance.yahoo.com/small-business/articles/everli-visa-announce-exclusive-partnership-123000622.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-03",
+          "material": false
+        },
+        {
+          "title": "Mastercard Just Raised Its Dividend 15%. Here’s How It Stacks Up Against Visa",
+          "link": "https://247wallst.com/investing/2026/12/02/mastercard-just-raised-its-dividend-15-heres-how-it-stacks-up-against-visa/?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-02",
-          "material": false
-        },
-        {
-          "title": "AI Fraud Surge Altering The Investment Case For Visa (V)?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ai-fraud-surge-altering-investment-220954758.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-01",
-          "material": false
-        },
-        {
-          "title": "The key AI worry that Visa’s BioCatch deal aims to solve",
-          "link": "https://www.americanbanker.com/payments/news/the-key-ai-worry-that-visa-s-biocatch-deal-aims-to-solve?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-01",
-          "material": false
-        },
-        {
-          "title": "How Arvest is boosting Visa’s ‘non-payment’ strategy",
-          "link": "https://www.americanbanker.com/news/how-arvest-is-boosting-visa-s-non-payment-strategy?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-01",
-          "material": false
-        },
-        {
-          "title": "How Much Of Visa Stock Rides On Its Bank Deals?",
-          "link": "https://www.trefis.com/stock/v/articles/630167/how-much-of-visa-stock-rides-on-its-bank-deals/2026-12-01?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-01",
-          "material": false
+          "material": true
         }
       ],
-      "material": false
+      "material": true
     },
     {
       "name": "Vår Energi",
       "items": [
         {
-          "title": "How Investors May Respond To Vår Energi (OB:VAR) Balder Production Start",
-          "link": "https://finance.yahoo.com/energy/articles/investors-may-respond-v-r-031809675.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-02",
+          "title": "Vår Energi receives credit rating upgrade from Moody's",
+          "link": "https://newsweb.oslobors.no/message/688165",
+          "source": "Oslo Børs Newsweb",
+          "published": "2026-12-03",
           "material": false
         },
         {
           "title": "Vår Energi ASA: Notification of trade by primary insider",
-          "link": "https://newsweb.oslobors.no/message/687892",
+          "link": "https://newsweb.oslobors.no/message/688033",
           "source": "Oslo Børs Newsweb",
-          "published": "2026-12-01",
+          "published": "2026-12-02",
+          "material": false
+        },
+        {
+          "title": "How Investors May Respond To Vår Energi (OB:VAR) Balder Production Start",
+          "link": "https://finance.yahoo.com/energy/articles/investors-may-respond-v-r-031809675.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-02",
           "material": false
         },
         {
@@ -428,13 +455,6 @@
           "link": "https://newsweb.oslobors.no/message/687717",
           "source": "Oslo Børs Newsweb",
           "published": "2026-11-30",
-          "material": false
-        },
-        {
-          "title": "Is Vår Energi (OB:VAR) A Bargain As Its NOK 10.5b Share Sale Resets Value?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/v-r-energi-ob-var-131342758.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-11-28",
           "material": false
         }
       ],
