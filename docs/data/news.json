@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:47:16.021516+00:00",
+  "generated_at": "2026-12-05T03:00:36.315448+00:00",
   "max_age_days": 21,
   "holdings": [
     {
@@ -26,15 +26,29 @@
       "name": "Alphabet A",
       "items": [
         {
-          "title": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing",
-          "link": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html?.tsrc=rss",
+          "title": "Google reveals major deadline amid quantum risks",
+          "link": "https://www.thestreet.com/crypto/policy/google-reveals-major-deadline-amid-quantum-risks?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-05",
+          "material": false
+        },
+        {
+          "title": "Alphabet's SpaceX Stake Is Down About $6 Billion Since Sept. 30. Here's What It's Worth Now.",
+          "link": "https://www.fool.com/investing/2026/12/04/alphabet-s-spacex-stake-is-down-about-usd6-billion-since-sept-30-here-s-what-it-s-worth-now/?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-04",
           "material": false
         },
         {
-          "title": "Google Is Planning Its Next Big Move for Search in 2027: A Personal AI Agent That Knows You and Acts on Your Behalf: Report",
-          "link": "https://finance.yahoo.com/technology/ai/articles/google-planning-next-big-move-023006473.html?.tsrc=rss",
+          "title": "Google Is Getting Closer to Bringing Ads to Gemini",
+          "link": "https://finance.yahoo.com/m/ba16b9a0-fc84-3473-b214-73b94c013aa1/google-is-getting-closer-to.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-04",
+          "material": false
+        },
+        {
+          "title": "Google's Waymo eyes a staggering $140 billion milestone",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/googles-waymo-eyes-staggering-140-201621410.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-04",
           "material": false
@@ -46,9 +60,37 @@
       "name": "Amazon.com",
       "items": [
         {
-          "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
-          "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
-          "source": "Yahoo Finance",
+          "title": "Amazon.com, Inc. Completes Offering of $13,000,000,000 of 0.75% Convertible Senior Notes due 2030",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU0NWd2VPamtGRWFUd2o5MHlqOVNfSmdnTktaN2Y2dU9jYTRuelc4b0VYbF83Nl9pblYyUVZtalJESkJ0N0d5bDlaalhRcERVRWhXREw0YmhxSTZrSkNmeXpNSjZ6RDRBb3h0ZzRISHVzaTE0VG5OeHRaLXhad0JIZ2R3MGpnVHhyMkl0Yi0xa1NvODN2NjJYY252R2w3MWxYOC1WZXVzTEZmTlBOQUoyemtZNko?oc=5",
+          "source": "Nasdaq",
+          "published": "2026-12-05",
+          "material": false
+        },
+        {
+          "title": "Form 8K Amazon.com Inc For: 4 December By Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZHhVNFpOX2NWX3BKR1lpZGNKcWFPU2NucEs5WjlvYUpqNTJNak93OUxDMFVSLUlaMkNFOGttTXNrcTlqb0VBRmJPSkw4NmVOQWNWMjZBRkJPTXMtcjdwS1NKY1ZwYmR6bjNDMGJrLXVTWVotVzFxQ1lMM3JRU0NrM2h2QUZUTHBsenB1anJYTmFVS1hGU1hDQjBWOXFnZw?oc=5",
+          "source": "Investing.com Nigeria",
+          "published": "2026-12-04",
+          "material": false
+        },
+        {
+          "title": "Amazon.com (AMZN): Amazon priced $13.0B of 0.75% convertible notes...",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOGxpbnJRSkxKX2dkOGRaYVR1YUIzM01sMV9DRC13SXQ5ZVdYUzE0TGNoQk12d0J4TWx1VnJwcGJuYXI1RC1IQ2J5QzVlRnRsWWZnQnJrelVOWmpKTEhFVTVkZ1FnWFc4N0daQlJpM09mMVduU2ZQck8tWmRvTVpTeVBONFplLVQ0TkNLUGJ1MFRPamZUcHBpZ1JZLU80YmV3M3Y5MnktbDNGWmFUVnc?oc=5",
+          "source": "Quantisnow",
+          "published": "2026-12-04",
+          "material": false
+        },
+        {
+          "title": "Amazon.com (NASDAQ:AMZN) Stock Falls 1.6% After Insider Selling",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd29ZRDBoSUM4dGxCN1N6WjNNWk5MQU92Smo5RWtSejZVbTdkU2w5NGxEZEI5cjdxVVg1UmNtcWVKYnpRSTNlNGh0S1FocjZxVG02YUQxWmExSzd4cG9FU0lwNmVyeEV2N1llMXl2emRmZENTOGxmd3U3YmozM2hwQmJlNG9pWXdiY280dUszalg3dGtWNURKdUVrUVVXSlBsYmpYQmlOYjVURmYyQTFBdjA1LWtIdDFQWUE?oc=5",
+          "source": "MarketBeat",
+          "published": "2026-12-04",
+          "material": false
+        },
+        {
+          "title": "What will Amazon.com, Inc. (AMZN) hit in December 2026?",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNemZEUDN4c0xBLXk1RXBJWGRrUGc1TXF5V3RZS1BLSHNGeHdlMGxDLWVFdVVGSm5HTUR0bWtGeWM0Rk1hSlBuYllGckw0aURNOU1oX09CcGxmeW5Dc2loNGZ1bzZPaEFERXE2UEhkMU1obTJodllwNlpkTjItUFoxR192VTNBd1FROTFyWmJ3azIxbXVtZGU1UEJ5Y3c5OVBRMFZmY0VBWUpCV21SaVo2ckdPY3lxVlFVNENIZWU1N0Y1S1lqdnoyT1U1Z0FZZFlta18w?oc=5",
+          "source": "Decrypt",
           "published": "2026-12-04",
           "material": false
         }
@@ -59,38 +101,38 @@
       "name": "ASML Holding",
       "items": [
         {
-          "title": "Update: Market Chatter: ASML Reduces Planned Job Cuts at Dutch Tech Unit",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-asml-reduces-planned-094016380.html?.tsrc=rss",
+          "title": "ASML Can't Build Enough Machines. Is the Stock Still Worth Holding?",
+          "link": "https://www.fool.com/investing/2026/12/04/asml-can-t-build-enough-machines-is-the-stock-still-worth-holding/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-05",
+          "material": false
+        },
+        {
+          "title": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
+          "link": "https://finance.yahoo.com/technology/ai/articles/asml-holding-enxtam-asml-machine-001935739.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-05",
+          "material": false
+        },
+        {
+          "title": "ASML (ASML) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/asml-asml-sees-more-significant-214502828.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-04",
           "material": false
         },
         {
-          "title": "ASML Holding (NasdaqGS:ASML) Is Investing €1.3 Billion To Expand Into AI",
-          "link": "https://finance.yahoo.com/technology/ai/articles/asml-holding-nasdaqgs-asml-investing-081208665.html?.tsrc=rss",
+          "title": "ASML Stocks Fall 2.06% as AI Selloff Tests Its Sold-Out 2027 Outlook",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/asml-stocks-fall-2-06-190124517.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-04",
           "material": false
         },
         {
-          "title": "Update: Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
-          "link": "https://finance.yahoo.com/economy/policy/articles/market-chatter-asml-apos-china-143551756.html?.tsrc=rss",
+          "title": "Dutch reject U.S. tweaks to ASML China curbs in Match Act, Bloomberg reports",
+          "link": "https://finance.yahoo.com/economy/policy/articles/dutch-reject-u-tweaks-asml-162839258.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-03",
-          "material": false
-        },
-        {
-          "title": "Semiconductor Lithography Systems Refurbishment Market - Global Forecast 2026-2032: Growth from $3.95 Billion (2026) to $6.84 Billion by 2032, Profiling ASML, Canon, Nikon, Carl Zeiss SMT & Other Key Players",
-          "link": "https://finance.yahoo.com/technology/articles/semiconductor-lithography-systems-refurbishment-market-141300398.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-03",
-          "material": false
-        },
-        {
-          "title": "Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-asml-apos-china-112726181.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-03",
+          "published": "2026-12-04",
           "material": false
         }
       ],
@@ -179,13 +221,6 @@
           "source": "Yahoo Finance",
           "published": "2026-11-19",
           "material": false
-        },
-        {
-          "title": "Mandatory notification of trade of primary insiders",
-          "link": "https://newsweb.oslobors.no/message/686515",
-          "source": "Oslo Børs Newsweb",
-          "published": "2026-11-13",
-          "material": false
         }
       ],
       "material": false
@@ -194,38 +229,38 @@
       "name": "Mastercard",
       "items": [
         {
-          "title": "The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-eli-070500739.html?.tsrc=rss",
+          "title": "Mastercard vs. Visa: Which Payment Network Stock Is a Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/04/mastercard-vs-visa-which-payment-network-stock-is-a-better-buy-for-2027/?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-04",
           "material": false
         },
         {
-          "title": "Top Analyst Reports for Eli Lilly, Mastercard & Marvell",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-eli-lilly-212600169.html?.tsrc=rss",
+          "title": "Syria owes Marie Colvin's family $302.5M for her 2012 killing. Now their lawyer has Chevron, Visa, Mastercard on notice",
+          "link": "https://finance.yahoo.com/economy/policy/articles/syria-owes-marie-colvins-family-190500326.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-03",
+          "published": "2026-12-04",
           "material": false
         },
         {
-          "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html?.tsrc=rss",
+          "title": "Mastercard stands out as the best non-SaaS tech stock",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stands-best-non-saas-144156417.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-03",
+          "published": "2026-12-04",
           "material": false
         },
         {
-          "title": "Mastercard Stock And Payment Rivals Facing The Next Security Reset",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stock-payment-rivals-facing-131130844.html?.tsrc=rss",
+          "title": "KBW Raises Its Mastercard Target to $780. Is It Still Too Low?",
+          "link": "https://www.tikr.com/blog/kbw-raises-its-mastercard-target-to-780-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261204-vf8568v9&.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-03",
+          "published": "2026-12-04",
           "material": false
         },
         {
-          "title": "Is Trending Stock Mastercard Incorporated (MA) a Buy Now?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-mastercard-incorporated-ma-130004599.html?.tsrc=rss",
+          "title": "The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-eli-070500739.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-03",
+          "published": "2026-12-04",
           "material": false
         }
       ],
@@ -235,24 +270,10 @@
       "name": "Microsoft",
       "items": [
         {
-          "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
-          "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
+          "title": "Microsoft’s (MSFT) Cloud Momentum Appears Priced In for 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-cloud-momentum-appears-211600384.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-04",
-          "material": false
-        },
-        {
-          "title": "SendTech Launches Three Free Email Deliverability Tools to Test Inbox Placement Across Google and Microsoft",
-          "link": "https://finance.yahoo.com/technology/articles/sendtech-launches-three-free-email-231200769.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-03",
-          "material": false
-        },
-        {
-          "title": "Microsoft Just Dropped 10% in a Month. Is It Time to Sell, or Load Up?",
-          "link": "https://www.tikr.com/blog/microsoft-just-dropped-10-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261203-9r3cv8p9&.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-03",
           "material": false
         }
       ],
@@ -266,6 +287,13 @@
     {
       "name": "Norbit",
       "items": [
+        {
+          "title": "Is Norbit (OB:NORBT) Still Undervalued Based On Future Cash Flow?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/norbit-ob-norbt-still-undervalued-201343376.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-04",
+          "material": false
+        },
         {
           "title": "Does Earnings Beat Change The Bull Case For Norbit (OB:NORBT)?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/does-earnings-beat-change-bull-011057743.html?.tsrc=rss",
@@ -319,42 +347,42 @@
       "name": "Visa",
       "items": [
         {
-          "title": "Visa's New Dividend Gives 2008 IPO Investors a 28% Yield on Their Original Investment",
-          "link": "https://www.fool.com/investing/2026/12/03/visa-s-new-dividend-gives-2008-ipo-investors-a-28-yield-on-their-original-investment/?.tsrc=rss",
+          "title": "Mastercard vs. Visa: Which Payment Network Stock Is a Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/04/mastercard-vs-visa-which-payment-network-stock-is-a-better-buy-for-2027/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-03",
-          "material": true
-        },
-        {
-          "title": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
-          "link": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-03",
+          "published": "2026-12-04",
           "material": false
         },
         {
-          "title": "Bruno Mars Takes Pinky Ring on Tour: Visa Infinite Cardholders Have a Way in",
-          "link": "https://finance.yahoo.com/media-advertising/articles/bruno-mars-takes-pinky-ring-170000105.html?.tsrc=rss",
+          "title": "Syria owes Marie Colvin's family $302.5M for her 2012 killing. Now their lawyer has Chevron, Visa, Mastercard on notice",
+          "link": "https://finance.yahoo.com/economy/policy/articles/syria-owes-marie-colvins-family-190500326.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-03",
+          "published": "2026-12-04",
           "material": false
         },
         {
-          "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html?.tsrc=rss",
+          "title": "Visa (V) Closes $2.4 Billion Fraud Intelligence Deal To Deepen Risk Services",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-closes-2-4-151859456.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-03",
+          "published": "2026-12-04",
           "material": false
         },
         {
-          "title": "Everli and Visa announce exclusive partnership to power every order, as Visa showcases Everli as its model for marketplace payments",
-          "link": "https://finance.yahoo.com/small-business/articles/everli-visa-announce-exclusive-partnership-123000622.html?.tsrc=rss",
+          "title": "PayPal vs. Visa: Which Stock Is a Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/04/paypal-vs-visa-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-03",
+          "published": "2026-12-04",
+          "material": false
+        },
+        {
+          "title": "Visa (V), What Is Behind The Fresh Attention?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-behind-fresh-attention-141852046.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-04",
           "material": false
         }
       ],
-      "material": true
+      "material": false
     },
     {
       "name": "Vår Energi",
