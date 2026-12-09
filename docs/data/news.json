@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:15:22.984263+00:00",
+  "generated_at": "2026-12-09T06:02:41.545795+00:00",
   "max_age_days": 21,
   "holdings": [
     {
@@ -26,24 +26,38 @@
       "name": "Alphabet A",
       "items": [
         {
-          "title": "Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
-          "link": "https://finance.yahoo.com/technology/articles/silicon-labs-launches-ecosystem-solutions-050100794.html?.tsrc=rss",
+          "title": "Intellicheck Appoints Former Google Privacy and Data Protection Executive Rob Leathern to Board of Directors",
+          "link": "https://finance.yahoo.com/technology/ai/articles/intellicheck-appoints-former-google-privacy-210500996.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-08",
           "material": false
         },
         {
-          "title": "Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet",
-          "link": "https://www.tikr.com/blog/waymos-sensor-stack-is-an-albatross-says-top-vc-steve-jurvetson-thats-a-warning-for-alphabet?ref=yahoofinance&tlnk=yf-261207-rcgcm9pp&.tsrc=rss",
+          "title": "Optical Character Recognition (OCR) Market Forecast to Grow from $16.8 Billion (2025) to $56.8 Billion by 2032, Profiling ABBYY, Adobe, Google, IBM, Microsoft & Other Key Players",
+          "link": "https://finance.yahoo.com/technology/ai/articles/optical-character-recognition-ocr-market-210100468.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-07",
+          "published": "2026-12-08",
           "material": false
         },
         {
-          "title": "Brave Sues Google Over Alleged Antitrust Violations",
-          "link": "https://www.mediapost.com/publications/article/419931/brave-sues-google-over-alleged-antitrust-violation.html?.tsrc=rss",
+          "title": "Machine Translation Market Forecast to Grow from $1.1 Billion (2025) to $2.5 Billion by 2032, Profiling Google, Microsoft, AWS, DeepL & Other Key Players",
+          "link": "https://finance.yahoo.com/technology/ai/articles/machine-translation-market-forecast-grow-210000642.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-07",
+          "published": "2026-12-08",
+          "material": false
+        },
+        {
+          "title": "Google Is “Not Monetizing Those Searches” Like Web Searches, Warns M.G. Siegler. That’s a Problem for Alphabet",
+          "link": "https://www.tikr.com/blog/google-is-not-monetizing-those-searches-like-web-searches-warns-m-g-siegler-thats-a-problem-for-alphabet?ref=yahoofinance&tlnk=yf-261208-pv29h7c3&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-08",
+          "material": false
+        },
+        {
+          "title": "Alphabet Stocks Rise as Stifel Opens Coverage at Hold With a $300 Target",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-rise-stifel-opens-192228292.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-08",
           "material": false
         }
       ],
@@ -53,17 +67,10 @@
       "name": "Amazon.com",
       "items": [
         {
-          "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
-          "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB?.tsrc=rss",
+          "title": "Amazon.com (AMZN), What Is Behind The Fresh Attention?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-behind-fresh-211144023.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-08",
-          "material": false
-        },
-        {
-          "title": "Amazon’s (AMZN) AI Business Could Earn More Than Wall Street Expects",
-          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-amzn-ai-business-could-211400191.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-07",
           "material": false
         }
       ],
@@ -72,6 +79,27 @@
     {
       "name": "ASML Holding",
       "items": [
+        {
+          "title": "ASML Layoffs Alert: How to Play ASML Stock as the Company Cuts Fewer Jobs Than Initially Planned",
+          "link": "https://www.barchart.com/story/news/9194285/asml-layoffs-alert-how-to-play-asml-stock-as-the-company-cuts-fewer-jobs-than-initially-planned?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-08",
+          "material": false
+        },
+        {
+          "title": "ASML Stocks Rise 0.77% as Congress Targets Its China Servicing in the MATCH Act",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/asml-stocks-rise-0-77-191320950.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-08",
+          "material": false
+        },
+        {
+          "title": "ASML (ENXTAM:ASML) Stock Could Be 21% Overvalued After Export Curbs Threaten China Sales",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/asml-enxtam-asml-stock-could-121505984.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-08",
+          "material": false
+        },
         {
           "title": "ASML (ASML) Faces a Capacity Test as Chipmaking Demand Outruns Supply",
           "link": "https://finance.yahoo.com/markets/stocks/articles/asml-asml-faces-capacity-test-202315586.html?.tsrc=rss",
@@ -84,27 +112,6 @@
           "link": "https://finance.yahoo.com/technology/articles/dutch-trade-minister-heads-washington-141512485.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-07",
-          "material": false
-        },
-        {
-          "title": "TSMC’s CEO Says Toolmakers “Did Not Give Us Enough Tools.” That’s Good News for ASML",
-          "link": "https://www.tikr.com/blog/tsmcs-ceo-says-toolmakers-did-not-give-us-enough-tools-thats-good-news-for-asml?ref=yahoofinance&tlnk=yf-261207-6vr47c93&.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-07",
-          "material": false
-        },
-        {
-          "title": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/06/apple-vs-asml-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-06",
-          "material": false
-        },
-        {
-          "title": "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory",
-          "link": "https://www.tikr.com/blog/over-half-of-asmls-low-na-euv-orders-now-come-from-dram-per-semianalysis-that-ties-asml-to-memory?ref=yahoofinance&tlnk=yf-261206-33g2q24g&.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-06",
           "material": false
         }
       ],
@@ -215,38 +222,38 @@
       "name": "Mastercard",
       "items": [
         {
-          "title": "Wall Street's $781 Mastercard stock call tells a bigger story",
-          "link": "https://www.thestreet.com/investing/wall-streets-781-mastercard-stock-call-tells-a-bigger-story?.tsrc=rss",
+          "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fintech-stock-picks-intuit-visa-201109346.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-08",
           "material": false
         },
         {
-          "title": "Mastercard clutches Cap One cards",
-          "link": "https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/?.tsrc=rss",
+          "title": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-pairs-trade-201027409.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-07",
+          "published": "2026-12-08",
           "material": false
         },
         {
-          "title": "Mastercard (MA): Services Growth Is Widening Its Margin Edge",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-services-growth-widening-155027323.html?.tsrc=rss",
+          "title": "This ETF Keeps About 100 of the S&P 500’s Highest-Quality Companies. Mastercard and Visa, Not Nvidia, Are Its Biggest Holdings",
+          "link": "https://247wallst.com/investing/etf/2026/12/08/this-etf-keeps-about-100-of-the-sp-500s-highest-quality-companies-mastercard-and-visa-not-nvidia-are-its-biggest-holdings/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-06",
+          "published": "2026-12-08",
           "material": false
         },
         {
-          "title": "CME vs. Mastercard: Which Financial Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/05/cme-vs-mastercard-which-financial-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+          "title": "Mastercard Stock Just Hit a Record While the Market Fell. Time to Take Profits?",
+          "link": "https://247wallst.com/investing/2026/12/08/mastercard-stock-just-hit-a-record-while-the-market-fell-time-to-take-profits/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-05",
+          "published": "2026-12-08",
           "material": false
         },
         {
-          "title": "What Is Mastercard No Longer Telling You?",
-          "link": "https://www.trefis.com/stock/ma/articles/631418/mastercard-no-longer-emphasizes-its-11-trillion-figure/2026-12-04?.tsrc=rss",
+          "title": "Mastercard (MA) Is Working To Keep A Major Credit Card Partner",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-working-keep-major-121229630.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-05",
+          "published": "2026-12-08",
           "material": false
         }
       ],
@@ -256,38 +263,38 @@
       "name": "Microsoft",
       "items": [
         {
-          "title": "IT sure Joins PSG-backed Be-Cloud and QualityHosting Group, Strengthening Microsoft Cloud and AI Capabilities Across Europe",
-          "link": "https://finance.yahoo.com/technology/ai/articles/sure-joins-psg-backed-cloud-070000698.html?.tsrc=rss",
+          "title": "Microsoft Security Chief Warns AI Attacks Demand AI Defenses",
+          "link": "https://www.marketbeat.com/instant-alerts/event-microsoft-security-chief-warns-ai-attacks-demand-ai-defenses-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-09",
+          "material": false
+        },
+        {
+          "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+          "link": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-09",
+          "material": false
+        },
+        {
+          "title": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
+          "link": "https://247wallst.com/investing/2026/12/08/anthony-pompliano-challenges-nvidia-and-microsoft-investors-who-see-no-value-in-bitcoin/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-09",
+          "material": false
+        },
+        {
+          "title": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
+          "link": "https://www.tikr.com/blog/satya-nadella-says-ai-safety-cant-wait-microsoft-can-afford-rules-that-slow-openai-and-anthropic?ref=yahoofinance&tlnk=yf-261208-vpmmj5rx&.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-08",
           "material": false
         },
         {
-          "title": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
-          "link": "https://www.thestreet.com/investing/why-coreweave-not-microsoft-takes-deepest-cut?.tsrc=rss",
+          "title": "Anthony Scaramucci Once Called Microsoft's $300 Billion Market Cap 'Ridiculous,' Now Says He 'Knows a Thing or Two About Getting Markets Wrong'",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/anthony-scaramucci-once-called-microsofts-223006984.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-08",
-          "material": false
-        },
-        {
-          "title": "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/openai-growth-concerns-impact-microsoft-011147040.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-08",
-          "material": false
-        },
-        {
-          "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla —  NVDA, TSLA, SPCX, MSFT In Focus",
-          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-08",
-          "material": false
-        },
-        {
-          "title": "Accenture vs. Microsoft: Which Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/07/accenture-vs-microsoft-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-07",
           "material": false
         }
       ],
@@ -314,13 +321,6 @@
           "source": "Yahoo Finance",
           "published": "2026-11-20",
           "material": false
-        },
-        {
-          "title": "NORBIT - Mandatory notification of trade",
-          "link": "https://newsweb.oslobors.no/message/686689",
-          "source": "Oslo Børs Newsweb",
-          "published": "2026-11-17",
-          "material": false
         }
       ],
       "material": false
@@ -334,17 +334,17 @@
       "name": "Protector Forsikring",
       "items": [
         {
+          "title": "Mandatory notification of trade - Protector Forsikring ASA",
+          "link": "https://newsweb.oslobors.no/message/688408",
+          "source": "Oslo Børs Newsweb",
+          "published": "2026-12-08",
+          "material": false
+        },
+        {
           "title": "Ny rente",
           "link": "https://newsweb.oslobors.no/message/688151",
           "source": "Oslo Børs Newsweb",
           "published": "2026-12-03",
-          "material": false
-        },
-        {
-          "title": "Mandatory notification of trade - Protector Forsikring ASA",
-          "link": "https://newsweb.oslobors.no/message/687927",
-          "source": "Oslo Børs Newsweb",
-          "published": "2026-12-01",
           "material": false
         },
         {
@@ -361,38 +361,38 @@
       "name": "Visa",
       "items": [
         {
-          "title": "Lights Out, Spending's Up - Late-Night Visitor Spending at Grand Prix Week Nearly Doubled[1]: Visa",
-          "link": "https://finance.yahoo.com/small-business/articles/lights-spendings-night-visitor-spending-020000596.html?.tsrc=rss",
+          "title": "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
+          "link": "https://www.marketbeat.com/instant-alerts/event-visa-ceo-us-payment-volume-up-10-as-consumer-spending-holds-firm-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-08",
           "material": false
         },
         {
-          "title": "What Could Visa Stock Be Worth Three Years From Now?",
-          "link": "https://www.trefis.com/stock/v/articles/631782/what-could-visa-stock-be-worth-three-years-from-now/2026-12-07?.tsrc=rss",
+          "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fintech-stock-picks-intuit-visa-201109346.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-07",
+          "published": "2026-12-08",
           "material": false
         },
         {
-          "title": "Visa (V): A Payments Compounder Adapting to Stablecoins",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-payments-compounder-adapting-155056355.html?.tsrc=rss",
+          "title": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-pairs-trade-201027409.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-06",
+          "published": "2026-12-08",
           "material": false
         },
         {
-          "title": "Visa and ADP Both Raised Their Dividends by Double Digits Heading Into 2027",
-          "link": "https://247wallst.com/investing/2026/12/06/visa-and-adp-both-raised-their-dividends-by-double-digits-heading-into-2027/?.tsrc=rss",
+          "title": "Latin America and the Caribbean Home to Six of the World's 15 Fastest-Growing AI Builder Markets, Visa Research Finds",
+          "link": "https://finance.yahoo.com/small-business/articles/latin-america-caribbean-concentrate-six-130000803.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-06",
+          "published": "2026-12-08",
           "material": false
         },
         {
-          "title": "1 Reason to Buy Visa Stock as Holiday Shopping Hits a Record",
-          "link": "https://www.fool.com/investing/2026/12/06/1-reason-to-buy-visa-stock-as-holiday-shopping-hits-a-record/?.tsrc=rss",
+          "title": "This ETF Keeps About 100 of the S&P 500’s Highest-Quality Companies. Mastercard and Visa, Not Nvidia, Are Its Biggest Holdings",
+          "link": "https://247wallst.com/investing/etf/2026/12/08/this-etf-keeps-about-100-of-the-sp-500s-highest-quality-companies-mastercard-and-visa-not-nvidia-are-its-biggest-holdings/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-06",
+          "published": "2026-12-08",
           "material": false
         }
       ],
@@ -401,6 +401,13 @@
     {
       "name": "Vår Energi",
       "items": [
+        {
+          "title": "Vår Energi (OB:VAR) Stock Looks About Right On Its 114% Run",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/v-r-energi-ob-var-131356216.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-08",
+          "material": false
+        },
         {
           "title": "Vår Energi receives credit rating upgrade from Moody's",
           "link": "https://newsweb.oslobors.no/message/688165",
@@ -427,13 +434,6 @@
           "link": "https://finance.yahoo.com/energy/articles/v-r-energi-ob-var-091151412.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-01",
-          "material": false
-        },
-        {
-          "title": "Balder Phase VI on stream, adding high-value barrels through the Jotun FPSO",
-          "link": "https://newsweb.oslobors.no/message/687717",
-          "source": "Oslo Børs Newsweb",
-          "published": "2026-11-30",
           "material": false
         }
       ],
