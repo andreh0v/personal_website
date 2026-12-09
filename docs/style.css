@@ -620,3 +620,35 @@ body.home { background: var(--paper); }
   .note { margin: 0; border: none; padding: 24px 16px; }
   .note-grid { grid-template-columns: 1fr; gap: 20px; }
 }
+
+#growth-table tr.mine td { font-weight: 600; }
+#growth-table td, #growth-table th { font-variant-numeric: tabular-nums; }
+
+/* Exposure (portfolio page) */
+.exposure-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.exposure-grid h3 {
+  font-family: var(--serif);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.exp-sub { color: var(--ink-soft); font-size: 0.8rem; margin-bottom: 10px; }
+
+.exp-row {
+  display: grid;
+  grid-template-columns: 140px 1fr 48px;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.86rem;
+  margin-bottom: 6px;
+}
+
+.exp-bar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+.exp-bar span { display: block; height: 100%; background: var(--accent); }
+.exp-pct { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink-soft); }

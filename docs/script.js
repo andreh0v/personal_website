@@ -228,22 +228,44 @@ async function renderPortfolioPage() {
   `;
 
 
+  const exp = portfolio.exposure;
+  if (exp) {
+    const bars = (rows) => rows.map((r) => `
+      <div class="exp-row"><span class="exp-label">${escapeHtml(r.label)}</span>
+        <span class="exp-bar"><span style="width:${r.pct}%"></span></span>
+        <span class="exp-pct">${r.pct.toFixed(1)}%</span></div>`).join("");
+    document.getElementById("exp-asset").innerHTML = bars(exp.asset_class);
+    document.getElementById("exp-region").innerHTML = bars(exp.region);
+    document.getElementById("exp-sector").innerHTML = bars(exp.sector);
+    document.getElementById("exposure-section").style.display = "block";
+  }
+
   const perf = portfolio.performance;
   if (perf && perf.periods.length) {
-    const fmtYears = (y) => `${y} year${y === 1 ? "" : "s"}`;
-    const benchLabels = perf.periods[0].benchmarks.map((b) => b.label);
-    document.querySelector("#growth-table thead").innerHTML = `<tr><th>Period</th>
-      <th class="num">Portfolio total</th><th class="num">Portfolio CAGR</th>
-      ${benchLabels.map((l) => `<th class="num">${escapeHtml(l)} CAGR</th>`).join("")}</tr>`;
-    document.querySelector("#growth-table tbody").innerHTML = perf.periods.map((p) => `<tr>
-      <td>${fmtYears(p.years)}</td>
-      <td class="num ${gainClass(p.return_pct)}">${fmtPct(p.return_pct)}</td>
-      <td class="num ${gainClass(p.cagr_pct)}"><strong>${fmtPct(p.cagr_pct)}</strong></td>
-      ${p.benchmarks.map((b) => `<td class="num ${gainClass(b.cagr_pct)}">${fmtPct(b.cagr_pct)}</td>`).join("")}</tr>`).join("");
+    // One row per series (portfolio, then each benchmark); one column per period,
+    // plus volatility and Sharpe over the longest period.
+    const periods = [...perf.periods].sort((a, b) => a.years - b.years);
+    const longest = periods[periods.length - 1];
+    const series = [{ label: "My portfolio", get: (p) => p, mine: true },
+      ...longest.benchmarks.map((b, i) => ({ label: b.label, get: (p) => p.benchmarks[i] }))];
+    const periodHead = (p) => p.years === 1 ? "1y return" : `${p.years}y CAGR`;
+    const fmtNum = (v, d = 2) => (v === null || v === undefined ? "—" : v.toFixed(d));
+    document.querySelector("#growth-table thead").innerHTML = `<tr><th></th>
+      ${periods.map((p) => `<th class="num">${periodHead(p)}</th>`).join("")}
+      <th class="num">Volatility (${longest.years}y)</th><th class="num">Sharpe (${longest.years}y)</th></tr>`;
+    document.querySelector("#growth-table tbody").innerHTML = series.map((s) => {
+      const L = s.get(longest);
+      const cell = (v, html) => `<td class="num${s.mine ? " strong" : ""}">${html}</td>`;
+      return `<tr${s.mine ? ' class="mine"' : ""}><td>${escapeHtml(s.label)}</td>
+        ${periods.map((p) => { const x = s.get(p); const v = p.years === 1 ? x.return_pct : x.cagr_pct;
+          return `<td class="num ${gainClass(v)}">${fmtPct(v)}</td>`; }).join("")}
+        ${cell(L.volatility_pct, L.volatility_pct === null || L.volatility_pct === undefined ? "—" : `${L.volatility_pct.toFixed(1)}%`)}
+        ${cell(L.sharpe, fmtNum(L.sharpe))}</tr>`;
+    }).join("");
     document.getElementById("growth-note").textContent =
-      `Compound annual growth rate up to ${perf.as_of.split("-").reverse().join(".")}. Portfolio figures are Nordnet's ` +
-      "time-weighted returns for the Nordnet accounts, so deposits and withdrawals don't distort them. Benchmarks are " +
-      "total-return indices over the same windows; MSCI ACWI is converted to NOK.";
+      `Up to ${perf.as_of.split("-").reverse().join(".")}. My figures are Nordnet's time-weighted returns and ` +
+      "volatility for the Nordnet accounts, so deposits and withdrawals don't distort them. Benchmarks are total-return " +
+      `indices over the same windows, in NOK. Sharpe = (CAGR − ${perf.risk_free_pct}% NOK short rate) / volatility.`;
     document.getElementById("growth-section").style.display = "block";
   }
 
