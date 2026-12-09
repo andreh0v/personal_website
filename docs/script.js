@@ -62,6 +62,17 @@ async function fetchText(path) {
   return res.text();
 }
 
+// Show "CV (PDF)" links only once docs/cv.pdf has been added.
+async function revealCvLinks() {
+  const links = document.querySelectorAll(".cv-link");
+  if (!links.length) return;
+  try {
+    const res = await fetch("cv.pdf", { method: "HEAD" });
+    if (res.ok) links.forEach((el) => { el.hidden = false; });
+  } catch (e) { /* stay hidden */ }
+}
+document.addEventListener("DOMContentLoaded", revealCvLinks);
+
 // ---------- Home page ----------
 
 async function renderHomePage() {
@@ -214,9 +225,20 @@ async function renderNews() {
     </details>`).join("");
 }
 
+// Colours from the stylesheet, so charts follow light/dark mode.
+const cssVar = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+function themeCharts() {
+  if (window.Chart) {
+    Chart.defaults.color = cssVar("--ink-soft");
+    Chart.defaults.borderColor = cssVar("--line");
+    Chart.defaults.font.family = cssVar("--mono");
+  }
+}
+
 // ---------- Portfolio page ----------
 
 async function renderPortfolioPage() {
+  themeCharts();
   renderNews();
   const portfolio = await fetchJSON("data/portfolio.json");
   const history = await fetchJSON("data/history.json");
@@ -277,7 +299,7 @@ async function renderPortfolioPage() {
       datasets: [{
         data: portfolio.composition.map((c) => c.pct),
         backgroundColor: portfolio.composition.map((_, i) => compPalette[i % compPalette.length]),
-        borderColor: "#faf9f6",
+        borderColor: cssVar("--paper-raised"),
         borderWidth: 2,
       }],
     },
@@ -297,8 +319,7 @@ async function renderPortfolioPage() {
     </tr>
   `).join("");
   document.getElementById("composition-note").textContent =
-    "Includes all holdings and cash/savings accounts. Small holdings are grouped once below "
-    + "a threshold rather than listed individually.";
+    "All holdings plus cash and savings. Positions under 2% are grouped.";
 
   new Chart(document.getElementById("value-chart"), {
     type: "line",
@@ -307,8 +328,8 @@ async function renderPortfolioPage() {
       datasets: [{
         label: "Blended unrealized return",
         data: history.map((h) => h.unrealized_return_pct),
-        borderColor: "#1f4d3f",
-        backgroundColor: "rgba(31,77,63,0.08)",
+        borderColor: cssVar("--accent"),
+        backgroundColor: cssVar("--accent-soft"),
         fill: true,
         tension: 0.15,
         pointRadius: 0,
@@ -350,7 +371,7 @@ async function renderPortfolioPage() {
       datasets: [{
         data: portfolio.holdings.map((h) => h.pct_of_portfolio || 0),
         backgroundColor: portfolio.holdings.map((_, i) => paletteBase[i % paletteBase.length]),
-        borderColor: "#faf9f6",
+        borderColor: cssVar("--paper-raised"),
         borderWidth: 2,
       }],
     },
@@ -386,6 +407,7 @@ async function renderPortfolioPage() {
       <div class="value ${gainClass(r.realized_return_pct)}" style="font-size:1.15rem;">${fmtPct(r.realized_return_pct)}</div>
       ${r.period_held ? `<div class="section-note" style="margin:4px 0 0;">${escapeHtml(r.period_held)}</div>` : ""}
       ${r.still_held ? `<div class="section-note" style="margin:2px 0 0;">Still in portfolio · ${r.pct_of_position_sold}% of position sold</div>` : ""}
+      ${r.why_sold ? `<div class="why-sold">“${escapeHtml(r.why_sold)}”</div>` : ""}
     </div>
   `).join("") || '<div class="summary-cell"><div class="label">No realized sales yet</div></div>';
 }
@@ -552,4 +574,40 @@ async function renderReadingPage() {
     reading.length ? `<div class="timeline-section"><h2>Currently reading</h2>${reading.map(item).join("")}</div>` : "",
     finished.length ? `<div class="timeline-section"><h2>Good reads</h2>${finished.map(item).join("")}</div>` : "",
   ].join("");
+}
+
+// ---------- Research page ----------
+
+async function renderResearchPage() {
+  const root = document.getElementById("research-root");
+  let index;
+  try { index = await fetchJSON("data/research.json"); } catch (e) { index = { writeups: [] }; }
+  const fmtDate = (iso) => (iso || "").split("-").reverse().join(".");
+  const file = new URLSearchParams(location.search).get("w");
+  const entry = index.writeups.find((w) => w.file === file);
+
+  if (entry) {
+    const md = await fetchText(`research/${encodeURIComponent(entry.file)}`);
+    const html = window.DOMPurify ? DOMPurify.sanitize(marked.parse(md)) : escapeHtml(md);
+    root.innerHTML = `
+      <p class="section-note"><a href="research.html">← All research</a></p>
+      <h2>${escapeHtml(entry.title)}${entry.owned ? '<span class="badge">owned</span>' : ""}</h2>
+      <p class="research-meta">${escapeHtml(entry.company)} (${escapeHtml(entry.ticker)}) · ${fmtDate(entry.date)} ·
+        my research puts fair value at <strong>${escapeHtml(entry.fair_value)} ${escapeHtml(entry.currency)}</strong>
+        (price when written: ${escapeHtml(entry.price_at_writing)} ${escapeHtml(entry.currency)}; ${escapeHtml(entry.method)})</p>
+      <article class="research-body">${html}</article>`;
+    return;
+  }
+  if (!index.writeups.length) {
+    root.innerHTML = '<p>The first write-ups are coming in early 2027.</p>';
+    return;
+  }
+  root.innerHTML = `<div class="table-scroll"><table>
+    <thead><tr><th>Date</th><th>Company</th><th class="num">My fair value</th><th class="num">Price when written</th><th>Method</th></tr></thead>
+    <tbody>${index.writeups.map((w) => `<tr>
+      <td class="num" style="text-align:left">${fmtDate(w.date)}</td>
+      <td><a href="research.html?w=${encodeURIComponent(w.file)}">${escapeHtml(w.company)}</a>${w.owned ? '<span class="badge">owned</span>' : ""}</td>
+      <td class="num">${escapeHtml(w.fair_value)} ${escapeHtml(w.currency)}</td>
+      <td class="num">${escapeHtml(w.price_at_writing)} ${escapeHtml(w.currency)}</td>
+      <td>${escapeHtml(w.method)}</td></tr>`).join("")}</tbody></table></div>`;
 }
