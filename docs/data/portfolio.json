@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:03:21.158279+00:00",
+  "generated_at": "2026-12-10T09:55:32.231832+00:00",
   "composition": [
     {
       "label": "KLP AksjeGlobal Indeks P",
@@ -18,7 +18,7 @@
     },
     {
       "label": "Other stocks (each under 2%)",
-      "pct": 8.66,
+      "pct": 8.64,
       "kind": "group",
       "members": [
         "Aker",
@@ -35,17 +35,17 @@
     },
     {
       "label": "Amazon.com",
-      "pct": 7.45,
+      "pct": 7.48,
       "kind": "exchange_traded"
     },
     {
       "label": "Visa",
-      "pct": 4.92,
+      "pct": 4.91,
       "kind": "exchange_traded"
     },
     {
       "label": "ASML Holding",
-      "pct": 4.37,
+      "pct": 4.35,
       "kind": "exchange_traded"
     },
     {
@@ -66,7 +66,7 @@
     },
     {
       "label": "Alphabet A",
-      "pct": 3.45,
+      "pct": 3.47,
       "kind": "exchange_traded"
     },
     {
@@ -91,7 +91,7 @@
     },
     {
       "label": "Microsoft",
-      "pct": 2.03,
+      "pct": 2.05,
       "kind": "exchange_traded"
     },
     {
@@ -135,7 +135,7 @@
       },
       {
         "label": "US",
-        "pct": 26.2
+        "pct": 26.3
       },
       {
         "label": "Norway",
@@ -157,11 +157,11 @@
       },
       {
         "label": "Technology",
-        "pct": 37.2
+        "pct": 37.3
       },
       {
         "label": "Financials",
-        "pct": 12.7
+        "pct": 12.6
       },
       {
         "label": "Energy",
@@ -190,24 +190,24 @@
       "name": "Amazon.com",
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 9.21,
-      "unrealized_gain_pct": 15.57,
+      "pct_of_portfolio": 9.24,
+      "unrealized_gain_pct": 15.94,
       "as_of": null
     },
     {
       "name": "Visa",
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 6.08,
-      "unrealized_gain_pct": 37.71,
+      "pct_of_portfolio": 6.07,
+      "unrealized_gain_pct": 37.51,
       "as_of": null
     },
     {
       "name": "Alphabet A",
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 4.26,
-      "unrealized_gain_pct": 72.12,
+      "pct_of_portfolio": 4.29,
+      "unrealized_gain_pct": 73.13,
       "as_of": null
     },
     {
@@ -215,15 +215,15 @@
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
       "pct_of_portfolio": 2.8,
-      "unrealized_gain_pct": 28.33,
+      "unrealized_gain_pct": 28.17,
       "as_of": null
     },
     {
       "name": "Microsoft",
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 2.51,
-      "unrealized_gain_pct": 14.46,
+      "pct_of_portfolio": 2.53,
+      "unrealized_gain_pct": 15.06,
       "as_of": null
     },
     {
@@ -238,16 +238,16 @@
       "name": "ASML Holding",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 5.4,
-      "unrealized_gain_pct": 67.65,
+      "pct_of_portfolio": 5.37,
+      "unrealized_gain_pct": 66.59,
       "as_of": null
     },
     {
       "name": "Protector Forsikring",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 1.79,
-      "unrealized_gain_pct": 11.24,
+      "pct_of_portfolio": 1.78,
+      "unrealized_gain_pct": 10.4,
       "as_of": null
     },
     {
@@ -255,15 +255,15 @@
       "type": "exchange_traded",
       "account": "ASK",
       "pct_of_portfolio": 1.71,
-      "unrealized_gain_pct": 4.52,
+      "unrealized_gain_pct": 4.69,
       "as_of": null
     },
     {
       "name": "Kongsberg Gruppen",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 1.66,
-      "unrealized_gain_pct": 27.67,
+      "pct_of_portfolio": 1.68,
+      "unrealized_gain_pct": 28.64,
       "as_of": null
     },
     {
@@ -279,15 +279,15 @@
       "type": "exchange_traded",
       "account": "ASK",
       "pct_of_portfolio": 1.06,
-      "unrealized_gain_pct": 35.94,
+      "unrealized_gain_pct": 35.73,
       "as_of": null
     },
     {
       "name": "DNB Bank",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 0.83,
-      "unrealized_gain_pct": 15.38,
+      "pct_of_portfolio": 0.82,
+      "unrealized_gain_pct": 14.3,
       "as_of": null
     },
     {
@@ -295,23 +295,23 @@
       "type": "exchange_traded",
       "account": "ASK",
       "pct_of_portfolio": 0.51,
-      "unrealized_gain_pct": 12.89,
+      "unrealized_gain_pct": 12.24,
       "as_of": null
     },
     {
       "name": "Aker",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 0.3,
-      "unrealized_gain_pct": 41.5,
+      "pct_of_portfolio": 0.28,
+      "unrealized_gain_pct": 31.89,
       "as_of": null
     },
     {
       "name": "Europris",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 0.25,
-      "unrealized_gain_pct": 18.81,
+      "pct_of_portfolio": 0.26,
+      "unrealized_gain_pct": 19.36,
       "as_of": null
     },
     {
@@ -529,7 +529,7 @@
       }
     ]
   },
-  "blended_unrealized_return_pct": 15.82,
+  "blended_unrealized_return_pct": 15.81,
   "performance": {
     "as_of": "2026-11-22",
     "source": "Nordnet portfolio report (time-weighted)",

@@ -1,10 +1,17 @@
 {
-  "generated_at": "2026-12-09T20:03:28.116334+00:00",
+  "generated_at": "2026-12-10T09:55:40.965358+00:00",
   "max_age_days": 21,
   "holdings": [
     {
       "name": "Aker",
       "items": [
+        {
+          "title": "Aker shares slide after Nscale pauses $45bn Anthropic data centre project",
+          "link": "https://finance.yahoo.com/technology/ai/articles/aker-shares-slide-nscale-pauses-090553077.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-10",
+          "material": false
+        },
         {
           "title": "Aker ASA: Mandatory Notification of Trade",
           "link": "https://newsweb.oslobors.no/message/687939",
@@ -26,36 +33,36 @@
       "name": "Alphabet A",
       "items": [
         {
-          "title": "Prediction: This Will Be Alphabet's Stock Price by the End of 2027",
-          "link": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-alphabet-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+          "title": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
+          "link": "https://finance.yahoo.com/energy/articles/google-backs-upgrade-16-hydropower-081500774.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-09",
+          "published": "2026-12-10",
           "material": false
         },
         {
-          "title": "Google Confirms Strategy To Reinvent Search Ad Experience For AI Era",
-          "link": "https://www.mediapost.com/publications/article/419984/google-sets-out-to-reinvent-search-ad-experience.html?.tsrc=rss",
+          "title": "Fervo Energy (FRVO) Could Be 55% Undervalued Following Its Google Power Deal",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fervo-energy-frvo-could-55-081256111.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-09",
+          "published": "2026-12-10",
           "material": false
         },
         {
-          "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
-          "link": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
+          "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-09",
+          "published": "2026-12-10",
           "material": false
         },
         {
-          "title": "Not Tesla. Not Alphabet. This Is the Robotaxi Stock I'd Buy for 2030.",
-          "link": "https://www.fool.com/investing/2026/12/09/not-tesla-not-alphabet-this-is-the-robotaxi-stock-id-buy-for-2030/?.tsrc=rss",
+          "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
+          "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-09",
+          "published": "2026-12-10",
           "material": false
         },
         {
-          "title": "Hyperscale Data Center Market Forecast to Grow from $234.60 Billion (2026) to $708.83 Billion by 2032, Profiling Amazon Web Services, Microsoft, Google, Equinix, Digital Realty & 25 Other Key Players",
-          "link": "https://finance.yahoo.com/technology/articles/hyperscale-data-center-market-forecast-183500452.html?.tsrc=rss",
+          "title": "Musk Jealous? He Calls YouTube “the Best Dataset” for AI Training. That’s Alphabet’s Edge as Grok Imagine Gains Traction",
+          "link": "https://www.tikr.com/blog/musk-jealous-he-calls-youtube-the-best-dataset-for-ai-training-thats-alphabets-edge-as-grok-imagine-gains-traction?ref=yahoofinance&tlnk=yf-261209-mgcw8c46&.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-09",
           "material": false
@@ -67,46 +74,67 @@
       "name": "Amazon.com",
       "items": [
         {
-          "title": "Stan Wong’s Past Picks: Amazon.com, Invesco DB Base Metals ETF & JPMorgan Chase",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVGVETDlfVnlnR0pfb0RxYlczdzNfazJ2VUs4ck02LVoxV3JsdVU3UU5uT0gzVEwwN3k5bE5icUgzWmVTUTZyTlVrZHFxWUNtVEZETXJsb3pxQWdoQTFEbVNWM2x4S0VBZmRvTmFjRmxIU1E3UHpIcXZiTHJfNnNNbDZZZVNlRzd0bWd2RkRPYkx6djhJZ0QwZXA4b19KNG9RVkxfTGdDUUVZVHhLbVEyNGxlNmhmajF5ZFlzSUhkMFVKbVpKOVRJR1pweUlzSEwtem93?oc=5",
-          "source": "BNN Bloomberg",
-          "published": "2026-12-09",
-          "material": false
-        },
-        {
-          "title": "Amazon Could Burn $152B, but Remains TD Cowen’s Top Pick - Amazon.com (NASDAQ:AMZN)",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMFZMUDJxVWRhSkVqTmd6eElGUUQ0OWZtS1VpQW1DWUZvZ3RWb2VTR1NabWZTNk9aZmloT3VRcUVHMjdqYk15bURBQXhZdW9sbkJYY182YndmNjZhbnVVNWlKRXEtdDdzN3VLNTJ6V1BkVFk1ZGxkTnh6LTkxV1l3Wk5Zb2FyYXJXM3piZlc3V0ttV0U1MURXS2JXWQ?oc=5",
-          "source": "Benzinga",
-          "published": "2026-12-09",
-          "material": false
-        },
-        {
-          "title": "Here's How Much $1,000 Invested In Amazon.com 15 Years Ago Would Be Worth Today",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNby1QSF9velF6YzdpLTZPRF9CRGNyWnVIQ0JhUDJ4NUhMVFNpbnhfNzFOZkpqNkt1MmZHZFpob3pVRFBuRHJoRDNid0Y1YzVIc1VBVWdWb0RWN1dKcngxcmVuX1dUeXJ3N1BEZnVjN0Fra2ptQTJSZGl1VklKTkxlWmR4SndtTWhZRWxRc0xFNjJNT28zRjRSLXR0amlhaUxWLUZ5OEFzREdSdFRpRXZFdjZlS3FVcjItOGtnNQ?oc=5",
-          "source": "Benzinga",
-          "published": "2026-12-09",
-          "material": false
-        },
-        {
-          "title": "Form 4 Amazon.com Inc For: 9 December",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUGxmQWY3ZXpwcXNaT0ZvVjZ1RXNtWE5BMXdtLXBBQ0FrSG8zYzZkaTZlQUtSc2FfSGZNSmw2UlZQLUpuS2w3WFF5akZENjhIeUxYMzFaVjJoRlZuLVRXV0xHMkxSc3NOVVBhTl9mb1A4MVpRcmpHZDRjSXFpdUFJN2NTOWh3eDVBS0JFbEFrdlRob2QyQTVXTHFTUHI?oc=5",
+          "title": "Form 4 Amazon.com Inc For: 10 December",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOWxUNkxaQ25IMEl6dzBBVnNwcVpVekxrYk4zZW5fMnBSNXdxRzF6UU42dmlRRWNMUnlURHYzZ0F2ZkNLSzhaaU9zM3V2MnI4OEYzR05KTXgzZmtwNDE5RDJPQXRpOUM5ZzZmbGRQMXNuYURuNDFjRV9qZzRnUzNuN3dBbjFfeFg5cDV6UC1wcFhjYS1MNXYzejZKSG5lZw?oc=5",
           "source": "Investing.com Canada",
+          "published": "2026-12-10",
+          "material": false
+        },
+        {
+          "title": "Rep. John McGuire Acquires Shares of Amazon.com, Inc. (NASDAQ:AMZN)",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUW5uYVEwdm9BdWY0WTdaTEFFejJpazl5elpDNHF1VHBncVZWeTdzdmVsRHdxREs0NlVVbGZEdE15cy1TN212RGRmSUJHQVB6WE9HVHh3dmtGbjVwQTBKanUtbXRFZ0lfWGM1UzhLdjR2ZkNZTE00dEFfUjVseGNOcWRqWnVldXU5TV9nZkdoaTBSME1pN241ZEdGM2hPR2NmVUZGQXdpWW5YZTZ3SmVFdnVGOF9UR2V2MEllQWtQOFRsQQ?oc=5",
+          "source": "MarketBeat",
+          "published": "2026-12-10",
+          "material": true
+        },
+        {
+          "title": "Amazon.com (NASDAQ:AMZN) Shares Acquired by Rep. Maria Elvira Salazar",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUEZXVjR6Tlh3ZEw5OVZEdFBtZEczSDlsUEdXZHFZek9KX0o0bjR3N2MwZ3dkYWNORUs4eXI4QVhBbW9hMF9VWDhCR0d4V2dDS0FGbTJZVEhzczVDUzg1al9nTGNFRnVESEUyVG5Eb1U5RTJFeENEQlNUWU1vLTRCNERucXRkV1JGWkpKY1VYLTJQX01EM0pKdHVuSzFGbFFfMVZPZVR3NUpaNm5ERFA1clQwbmFfd2dPZnZ5UjhmRmo1TFBoVFFF?oc=5",
+          "source": "MarketBeat",
+          "published": "2026-12-10",
+          "material": true
+        },
+        {
+          "title": "Amazon.com purchase by John J Mr McGuire III in IRA filing",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN2Z1T1U4a3FkUjJVVGJfaFIzeTFVS21tNFhZeXRrdlpUbl90NWZIR3JlTmNTdlJYYU53dzRqTTNTOTRwbDhwN29adV9ScnpUZmJpUVNrRGRNQzJLVFRBcEdERV9odFRULVlKNlF6dTNjSWxzbEdBeHlfenFUTjEwSXFFaGFHNHFnSDA0UjNhMVFoSk5MVWs2Q1V5YmNocTQ3eDJXRk53d1BHX2E1bGdJcEVEazdPYmN1NWc?oc=5",
+          "source": "Investing.com Nigeria",
           "published": "2026-12-09",
           "material": false
         },
         {
-          "title": "Amazon.com (AMZN), What Is Behind The Fresh Attention?",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZnZlSnBVbXRtRHF0dDdmNWxCS1RCOHNnLTBKMXZCWXI5M3VCSVBSajk5S0ZOWjJqVTZ2TEkyV0FueGJGc2RIVkY2bUtKMy1jY0t1VlpyYTFXUEJoMHdSQk9GUU5NN1N5RjRJTU9OVFpleS1tMV9qVF94QlJGWkkxS1hGQks0VE5hbFZ5LXlFZi00WE0wMEhQYg?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-08",
+          "title": "Amazon Keeps Making Progress With Trainium (NASDAQ:AMZN)",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaU1aODlVcWRodzdBSmp0ZlNiMEFfQUlLZ0JXSGdwZFVESVczbXBHV0ZVaXBNWXAxOHhIMXRFOXJNX2xSYXFFSHdqYkJOM0VUbjlqRmlVc0dRWUVGakN3MG5vZDFESEVRWHFvN2RNR04wR0tmRVJPUE9id2JKbFpzN1NQZmtiNFI4eW4w?oc=5",
+          "source": "Seeking Alpha",
+          "published": "2026-12-09",
           "material": false
         }
       ],
-      "material": false
+      "material": true
     },
     {
       "name": "ASML Holding",
       "items": [
+        {
+          "title": "The Zacks Analyst Blog Highlights ASML, AbbVie, Tencent, Canterbury Park and Autoscope",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-asml-062300165.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-10",
+          "material": false
+        },
+        {
+          "title": "Top Research Reports for ASML, AbbVie & Tencent",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-asml-abbvie-215500107.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-09",
+          "material": false
+        },
+        {
+          "title": "ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
+          "link": "https://www.tikr.com/blog/asml-cant-make-the-machines-fast-enough-says-top-investor-good-news-for-the-ai-trade-and-great-news-for-pricing-power?ref=yahoofinance&tlnk=yf-261209-hwp4577h&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-09",
+          "material": false
+        },
         {
           "title": "ASML Drops Sobering Warning for Semiconductor Investors",
           "link": "https://finance.yahoo.com/technology/articles/asml-drops-sobering-warning-semiconductor-173844735.html?.tsrc=rss",
@@ -117,27 +145,6 @@
         {
           "title": "European Equities Higher in Wednesday Trading; ASML Says Tighter US Chip Controls May Trigger China Retaliation",
           "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-higher-wednesday-trading-171045594.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-09",
-          "material": false
-        },
-        {
-          "title": "ASML Says US Chip Curbs Could Backfire by Helping China",
-          "link": "https://finance.yahoo.com/technology/articles/asml-says-us-chip-curbs-163555065.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-09",
-          "material": false
-        },
-        {
-          "title": "Can ASML Capitalize on Growing Demand in the Global Smartphone Market?",
-          "link": "https://finance.yahoo.com/technology/articles/asml-capitalize-growing-demand-global-143400345.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-09",
-          "material": false
-        },
-        {
-          "title": "ASML Is Down Nearly 20% Over 6 Months: This Massive Bank Says It Will Double in 12 Months",
-          "link": "https://247wallst.com/investing/2026/12/09/asml-is-down-nearly-20-over-6-months-this-massive-bank-says-it-will-double-in-12-months/?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-09",
           "material": false
@@ -264,6 +271,13 @@
       "name": "Mastercard",
       "items": [
         {
+          "title": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-one-best-225051509.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-09",
+          "material": false
+        },
+        {
           "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
           "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad?.tsrc=rss",
           "source": "Yahoo Finance",
@@ -290,13 +304,6 @@
           "source": "Yahoo Finance",
           "published": "2026-12-08",
           "material": false
-        },
-        {
-          "title": "This ETF Keeps About 100 of the S&P 500’s Highest-Quality Companies. Mastercard and Visa, Not Nvidia, Are Its Biggest Holdings",
-          "link": "https://247wallst.com/investing/etf/2026/12/08/this-etf-keeps-about-100-of-the-sp-500s-highest-quality-companies-mastercard-and-visa-not-nvidia-are-its-biggest-holdings/?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-08",
-          "material": false
         }
       ],
       "material": true
@@ -305,42 +312,42 @@
       "name": "Microsoft",
       "items": [
         {
-          "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
-          "link": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
+          "title": "BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson",
+          "link": "https://finance.yahoo.com/technology/articles/bearingpoint-strengthens-microsoft-capabilities-acquisition-090000204.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-10",
+          "material": true
+        },
+        {
+          "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
+          "link": "https://www.marketbeat.com/instant-alerts/event-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-10",
+          "material": false
+        },
+        {
+          "title": "Microsoft Security Shock Puts Check Point Stock In Focus",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-security-shock-puts-check-221100798.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-09",
           "material": false
         },
         {
-          "title": "Musk Sees GPU Rents “Increase Significantly.” IREN Rented Microsoft Its Biggest Block at $9.7 Million per MW",
-          "link": "https://www.tikr.com/blog/musk-sees-gpu-rents-increase-significantly-iren-rented-microsoft-its-biggest-block-at-9-7-million-per-mw?ref=yahoofinance&tlnk=yf-261209-84m44whp&.tsrc=rss",
+          "title": "Microsoft (MSFT) Stock Dips While Market Gains: Key Facts",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-dips-while-214505207.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-09",
           "material": false
         },
         {
-          "title": "Hyperscale Data Center Market Forecast to Grow from $234.60 Billion (2026) to $708.83 Billion by 2032, Profiling Amazon Web Services, Microsoft, Google, Equinix, Digital Realty & 25 Other Key Players",
-          "link": "https://finance.yahoo.com/technology/articles/hyperscale-data-center-market-forecast-183500452.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-09",
-          "material": false
-        },
-        {
-          "title": "Microsoft Stocks Fall 2.11% After President Asks Congress to Let Government Halt AI Releases",
-          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-stocks-fall-2-11-175544612.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-09",
-          "material": false
-        },
-        {
-          "title": "Microsoft President Issues Stark AI Warning for 2027",
-          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-president-issues-stark-ai-170649381.html?.tsrc=rss",
+          "title": "Correction: Power Apps for Manufacturers: Custom Shop-Floor Apps Built Inside Microsoft 365",
+          "link": "https://finance.yahoo.com/technology/articles/correction-power-apps-manufacturers-custom-203000494.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-09",
           "material": false
         }
       ],
-      "material": false
+      "material": true
     },
     {
       "name": "Mowi",
@@ -411,6 +418,13 @@
       "name": "Visa",
       "items": [
         {
+          "title": "Here’s Why Visa is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-visa-among-stocks-billionaire-230123255.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-09",
+          "material": false
+        },
+        {
           "title": "Visa (V) Stock Looks Near Fair Value Today",
           "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-looks-near-171128552.html?.tsrc=rss",
           "source": "Yahoo Finance",
@@ -434,13 +448,6 @@
         {
           "title": "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
           "link": "https://www.marketbeat.com/instant-alerts/event-visa-ceo-us-payment-volume-up-10-as-consumer-spending-holds-firm-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-08",
-          "material": false
-        },
-        {
-          "title": "Visa's Dan Roesbery on Stablecoins, Open USD and the Future of Money Movement",
-          "link": "https://finance.yahoo.com/video/visas-dan-roesbery-stablecoins-open-201554026.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-08",
           "material": false
