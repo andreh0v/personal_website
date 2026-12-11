@@ -265,6 +265,10 @@
   },
   {
     "date": "2026-12-10",
-    "unrealized_return_pct": 15.81
+    "unrealized_return_pct": "15.81"
+  },
+  {
+    "date": "2026-12-11",
+    "unrealized_return_pct": 14.57
   }
 ]
