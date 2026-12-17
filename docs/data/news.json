@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:36:26.598631+00:00",
+  "generated_at": "2026-12-17T01:53:35.950551+00:00",
   "max_age_days": 21,
   "holdings": [
     {
@@ -26,36 +26,36 @@
       "name": "Alphabet A",
       "items": [
         {
-          "title": "Google Unveils New Flow Agent to Expand AI Video Creation",
-          "link": "https://finance.yahoo.com/technology/ai/articles/google-unveils-flow-agent-expand-090126699.html?.tsrc=rss",
+          "title": "Google Locks In 519K SF In San Francisco Financial District Office Complex",
+          "link": "https://www.bisnow.com/news/san-francisco/office/google-locks-in-519k-sf-in-financial-district-office-complex?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-17",
+          "material": false
+        },
+        {
+          "title": "Google’s latest service shutdown says a lot about where it’s headed",
+          "link": "https://www.thestreet.com/crypto/technology/googles-latest-service-shutdown-says-a-lot-about-where-its-headed?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-16",
           "material": false
         },
         {
-          "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
-          "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM?.tsrc=rss",
+          "title": "Hudson Pacific Signs Renewal and Expansion Lease with Google at Rincon Center",
+          "link": "https://finance.yahoo.com/real-estate/articles/hudson-pacific-signs-renewal-expansion-220000103.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-16",
           "material": false
         },
         {
-          "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
-          "link": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html?.tsrc=rss",
+          "title": "Alphabet (GOOGL) Rises Higher Than Market: Key Facts",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-rises-higher-market-214504697.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-16",
           "material": false
         },
         {
-          "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
-          "link": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-16",
-          "material": false
-        },
-        {
-          "title": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
-          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-musk-spacex-beat-openai-anthropic-google-42-trillion-sales/cN56sEiRaRc?.tsrc=rss",
+          "title": "Alphabet Inc. (GOOG) Outperforms Broader Market: What You Need to Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-outperforms-broader-214504590.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-16",
           "material": false
@@ -67,8 +67,8 @@
       "name": "Amazon.com",
       "items": [
         {
-          "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
-          "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM?.tsrc=rss",
+          "title": "What Does Amazon.com (AMZN) Gain From Its Laser AI Chip Deal?",
+          "link": "https://finance.yahoo.com/technology/ai/articles/does-amazon-com-amzn-gain-191219003.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-16",
           "material": false
@@ -79,6 +79,20 @@
     {
       "name": "ASML Holding",
       "items": [
+        {
+          "title": "Netherlands Plans to Lobby Trump Against a Chip Bill. ASML Expected About 20% of Its 2026 Sales From China",
+          "link": "https://www.tikr.com/blog/netherlands-plans-to-lobby-trump-against-a-chip-bill-asml-expected-about-20-of-its-2026-sales-from-china?ref=yahoofinance&tlnk=yf-261216-4xx55375&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-16",
+          "material": false
+        },
+        {
+          "title": "Why ASML Holding Stock Popped Today",
+          "link": "https://www.fool.com/investing/2026/12/16/why-asml-holding-stock-popped-today/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-16",
+          "material": false
+        },
         {
           "title": "ASML Holding (ENXTAM:ASML) Back In The Spotlight As Fair Value Debate Heats Up",
           "link": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-enxtam-asml-back-051525262.html?.tsrc=rss",
@@ -98,20 +112,6 @@
           "link": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china/?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-15",
-          "material": false
-        },
-        {
-          "title": "Taiwan Semiconductor Manufacturing vs. ASML: Which AI Stock Will Outperform in 2027?",
-          "link": "https://www.fool.com/investing/2026/12/14/taiwan-semiconductor-manufacturing-vs-asml-which-ai-stock-will-outperform-in-2027/?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-14",
-          "material": false
-        },
-        {
-          "title": "ASML vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Giant Is the Smarter Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/14/asml-vs-qualcomm-as-ai-bubble-fears-grow-which-semiconductor-giant-is-the-smarter-buy-for-2027/?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-14",
           "material": false
         }
       ],
@@ -160,6 +160,13 @@
       "name": "Kongsberg Gruppen",
       "items": [
         {
+          "title": "Denmark acquires Joint Strike Missile",
+          "link": "https://newsweb.oslobors.no/message/689162",
+          "source": "Oslo Børs Newsweb",
+          "published": "2026-12-16",
+          "material": true
+        },
+        {
           "title": "KONGSBERG and Vard team up to pursue standardised vessels program in Norway -KONGSBERG and Fincantieri to jointly pursue international opportunities for Vanguard vessels",
           "link": "https://newsweb.oslobors.no/message/688507",
           "source": "Oslo Børs Newsweb",
@@ -186,53 +193,46 @@
           "source": "Yahoo Finance",
           "published": "2026-12-03",
           "material": false
-        },
-        {
-          "title": "Is Kongsberg Gruppen (OB:KOG) Priced For Too Much Earnings Optimism?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/kongsberg-gruppen-ob-kog-priced-043456401.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-03",
-          "material": false
         }
       ],
-      "material": false
+      "material": true
     },
     {
       "name": "Mastercard",
       "items": [
         {
+          "title": "Mastercard (MA) Expands Global AI Card Spend Intelligence for Commercial Payments",
+          "link": "https://finance.yahoo.com/technology/ai/articles/mastercard-ma-expands-global-ai-181126761.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-16",
+          "material": false
+        },
+        {
+          "title": "Can Mastercard Turn AI-Powered Spend Audits Into a Stronger Edge?",
+          "link": "https://finance.yahoo.com/technology/ai/articles/mastercard-turn-ai-powered-spend-161300464.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-16",
+          "material": false
+        },
+        {
+          "title": "Forget Visa and Mastercard: These 3 Overlooked Payments Stocks Also Pay Dividends",
+          "link": "https://247wallst.com/investing/2026/12/16/forget-visa-and-mastercard-these-3-overlooked-payments-stocks-also-pay-dividends/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-16",
+          "material": false
+        },
+        {
+          "title": "Mastercard Is Finally Lapping Capital One’s Debit Move. Bank of America Sees Another 25%",
+          "link": "https://www.tikr.com/blog/mastercard-is-finally-lapping-capital-ones-debit-move-bank-of-america-sees-another-25?ref=yahoofinance&tlnk=yf-261216-6p87pvp8&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-16",
+          "material": false
+        },
+        {
           "title": "MasterCard (MA) Registers a Bigger Fall Than the Market: Important Facts to Note",
           "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-registers-bigger-fall-215005830.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-15",
-          "material": false
-        },
-        {
-          "title": "Mastercard vs. S&P Global: Which Financial Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/15/mastercard-vs-s-and-p-global-which-financial-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-15",
-          "material": false
-        },
-        {
-          "title": "AppZen expands its relationship with Mastercard to bring AI-powered card spend intelligence to businesses worldwide",
-          "link": "https://finance.yahoo.com/technology/ai/articles/appzen-expands-relationship-mastercard-bring-120000394.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-15",
-          "material": false
-        },
-        {
-          "title": "UBS Raises Its Mastercard Target to $800. Is It Still Too Low?",
-          "link": "https://www.tikr.com/blog/ubs-raises-its-mastercard-target-to-800-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261215-mmv2j6f2&.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-15",
-          "material": false
-        },
-        {
-          "title": "Warren Buffett Bought Mastercard 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This",
-          "link": "https://247wallst.com/investing/2026/12/13/warren-buffett-bought-mastercard-15-years-ago-and-sold-all-of-it-this-year-5000-invested-then-is-now-worth-this-2/?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-14",
           "material": false
         }
       ],
@@ -242,38 +242,24 @@
       "name": "Microsoft",
       "items": [
         {
-          "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.",
-          "link": "https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/?.tsrc=rss",
+          "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
+          "link": "https://247wallst.com/investing/2026/12/16/microsoft-was-the-one-stock-retirees-never-worried-about-it-just-fell-23-in-six-weeks/?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-16",
           "material": false
         },
         {
-          "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
-          "link": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html?.tsrc=rss",
+          "title": "Microsoft’s Satya Nadella Just Poked a Hole in Wall Street’s Trillion-Dollar AI Spending Spree",
+          "link": "https://247wallst.com/investing/2026/12/16/microsofts-satya-nadella-just-poked-a-hole-in-wall-streets-trillion-dollar-ai-spending-spree/?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-16",
           "material": false
         },
         {
-          "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
-          "link": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi?.tsrc=rss",
+          "title": "S&P Tech Is “Supposed to Grow 44%” in Earnings Next Year, per CNBC’s Closing Bell. Can Nvidia, Microsoft Deliver?",
+          "link": "https://www.tikr.com/blog/sp-tech-is-supposed-to-grow-44-in-earnings-next-year-per-cnbcs-closing-bell-can-nvidia-microsoft-deliver?ref=yahoofinance&tlnk=yf-261216-qm95qh9j&.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-16",
-          "material": false
-        },
-        {
-          "title": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
-          "link": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23&.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-15",
-          "material": false
-        },
-        {
-          "title": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
-          "link": "https://beincrypto.com/jpmorgan-microsoft-stock-focus-list-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-15",
           "material": false
         }
       ],
@@ -322,6 +308,13 @@
       "name": "Protector Forsikring",
       "items": [
         {
+          "title": "Mandatory notification of trade - Protector Forsikring ASA",
+          "link": "https://newsweb.oslobors.no/message/689186",
+          "source": "Oslo Børs Newsweb",
+          "published": "2026-12-16",
+          "material": false
+        },
+        {
           "title": "Protector Forsikring (OB:PROT) Stock May Be 35% Undervalued On Strong Equity Returns",
           "link": "https://finance.yahoo.com/markets/stocks/articles/protector-forsikring-ob-prot-stock-081212958.html?.tsrc=rss",
           "source": "Yahoo Finance",
@@ -329,24 +322,10 @@
           "material": false
         },
         {
-          "title": "Mandatory notification of trade - Protector Forsikring ASA",
-          "link": "https://newsweb.oslobors.no/message/688796",
-          "source": "Oslo Børs Newsweb",
-          "published": "2026-12-11",
-          "material": false
-        },
-        {
           "title": "Ny rente",
           "link": "https://newsweb.oslobors.no/message/688151",
           "source": "Oslo Børs Newsweb",
           "published": "2026-12-03",
-          "material": false
-        },
-        {
-          "title": "Is Protector Forsikring (OB:PROT) Still Undervalued After A 5 Year Surge?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/protector-forsikring-ob-prot-still-181422570.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-11-25",
           "material": false
         }
       ],
@@ -356,38 +335,38 @@
       "name": "Visa",
       "items": [
         {
-          "title": "Asia Pacific Emerging as a Home for AI-powered Entrepreneurship, with Eight Markets in the Global Top 30: Visa Report",
-          "link": "https://finance.yahoo.com/small-business/articles/asia-pacific-emerging-home-ai-030000611.html?.tsrc=rss",
+          "title": "A Billion Reasons to Tap: Visa Tap to Phone Surpasses 1 Billion Transactions Globally",
+          "link": "https://finance.yahoo.com/small-business/articles/billion-reasons-tap-visa-tap-130000319.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-16",
           "material": false
         },
         {
-          "title": "Visa (V) Registers a Bigger Fall Than the Market: Important Facts to Note",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-registers-bigger-fall-214504275.html?.tsrc=rss",
+          "title": "Forget Visa and Mastercard: These 3 Overlooked Payments Stocks Also Pay Dividends",
+          "link": "https://247wallst.com/investing/2026/12/16/forget-visa-and-mastercard-these-3-overlooked-payments-stocks-also-pay-dividends/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-15",
+          "published": "2026-12-16",
           "material": false
         },
         {
-          "title": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
-          "link": "https://www.kiplinger.com/investing/stocks/dow-dives-786-points-as-american-express-visa-slide-stock-market-today?.tsrc=rss",
+          "title": "Visa Is Up 20% in a Year. Wells Fargo Sees Another 16%",
+          "link": "https://www.tikr.com/blog/visa-is-up-20-in-a-year-wells-fargo-sees-another-16?ref=yahoofinance&tlnk=yf-261216-49pp3wxp&.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-15",
+          "published": "2026-12-16",
           "material": false
         },
         {
-          "title": "Dow Jones Credit Card Giant Visa, GE Aerospace In Or Near Buy Zones",
-          "link": "https://finance.yahoo.com/m/3fdcbf80-2004-3f4e-898b-51b72ab98ac7/dow-jones-credit-card-giant.html?.tsrc=rss",
+          "title": "Visa Is Up 20% in a Year. Bank of America’s $500 Target Needs Its Premium Multiple to Hold",
+          "link": "https://www.tikr.com/blog/visa-is-up-20-in-a-year-bank-of-americas-500-target-needs-its-premium-multiple-to-hold?ref=yahoofinance&tlnk=yf-261216-2rf8rpc7&.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-15",
+          "published": "2026-12-16",
           "material": false
         },
         {
-          "title": "A Billion Reasons to Tap: Visa Tap to Phone Surpasses 1 Billion Transactions Globally",
-          "link": "https://finance.yahoo.com/small-business/articles/billion-reasons-tap-visa-tap-130000319.html?.tsrc=rss",
+          "title": "GIDX and Visa collaborate on telehealth payment and risk tools",
+          "link": "https://www.electronicpaymentsinternational.com/news/gidx-visa-collaborate-telehealth-payment/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-15",
+          "published": "2026-12-16",
           "material": false
         }
       ],
