@@ -564,7 +564,7 @@ async function renderReadingPage() {
   const item = (b) => `
     <div class="timeline-item">
       <div class="role">${escapeHtml(b.title)}</div>
-      <div class="meta">${escapeHtml(b.author || "")}${b.date_finished ? ` · finished ${escapeHtml(b.date_finished)}` : ""}${b.rating ? ` · ${stars(b.rating)}` : ""}</div>
+      <div class="meta">${escapeHtml(b.author || "")}${b.date_finished && b.status.toLowerCase() !== "reading" ? ` · finished ${escapeHtml(b.date_finished)}` : ""}${b.rating ? ` · ${stars(b.rating)}` : ""}</div>
       ${b.takeaway ? `<div>${escapeHtml(b.takeaway)}</div>` : ""}
     </div>`;
   const reading = books.filter((b) => (b.status || "").toLowerCase() === "reading");
