@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:28:26.642347+00:00",
+  "generated_at": "2026-12-20T13:59:20.447762+00:00",
   "max_age_days": 21,
   "holdings": [
     {
@@ -26,31 +26,38 @@
       "name": "Alphabet A",
       "items": [
         {
-          "title": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
-          "link": "https://www.tikr.com/blog/tesla-earns-9x-waymos-profit-per-ride-says-wells-fargo-alphabet-has-a-robotaxi-problem?ref=yahoofinance&tlnk=yf-261219-925339r7&.tsrc=rss",
+          "title": "Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win",
+          "link": "https://www.marketbeat.com/articles/alphabet-stock-is-lagging-but-its-ai-machine-may-be-built-to-win/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-19",
+          "published": "2026-12-20",
           "material": false
         },
         {
-          "title": "Alphabet and Anthropic Could Face “a Strict Liability Standard” for AI Cyberattacks Under a Senate Bill",
-          "link": "https://www.tikr.com/blog/alphabet-and-anthropic-could-face-a-strict-liability-standard-for-ai-cyberattacks-under-a-senate-bill?ref=yahoofinance&tlnk=yf-261219-x8chq263&.tsrc=rss",
+          "title": "Berkshire Hathaway Owns Alphabet. Here's Why Warren Buffett's Successor Might Buy More.",
+          "link": "https://www.fool.com/investing/2026/12/20/berkshire-hathaway-owns-alphabet-heres-why-warren-buffetts-successor-might-buy-more/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-19",
+          "published": "2026-12-20",
           "material": false
         },
         {
-          "title": "Alphabet Stock Is 30% Off Its High Near Its Cheapest P/E in a Decade. Buy the Dip?",
-          "link": "https://247wallst.com/investing/2026/12/19/alphabet-stock-is-30-off-its-high-near-its-cheapest-p-e-in-a-decade-buy-the-dip/?.tsrc=rss",
+          "title": "YouTube Is Alphabet's Most Overlooked Business",
+          "link": "https://www.fool.com/investing/2026/12/20/youtube-is-alphabet-s-most-overlooked-business/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-19",
+          "published": "2026-12-20",
           "material": false
         },
         {
-          "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-          "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-being-sued-four-011555996.html?.tsrc=rss",
+          "title": "Anthropic Spends 76% of Its Compute on Training, Google Just 40%, per Morgan Stanley. That’s Great News for Alphabet",
+          "link": "https://www.tikr.com/blog/anthropic-spends-76-of-its-compute-on-training-google-just-40-per-morgan-stanley-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261220-8cp94h7r&.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-19",
+          "published": "2026-12-20",
+          "material": false
+        },
+        {
+          "title": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
+          "link": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-043005569.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-20",
           "material": false
         }
       ],
@@ -145,11 +152,11 @@
       "name": "Kongsberg Gruppen",
       "items": [
         {
-          "title": "Denmark acquires Joint Strike Missile",
-          "link": "https://newsweb.oslobors.no/message/689162",
+          "title": "Danmark anskaffer Joint Strike Missile",
+          "link": "https://newsweb.oslobors.no/message/689163",
           "source": "Oslo Børs Newsweb",
           "published": "2026-12-16",
-          "material": true
+          "material": false
         },
         {
           "title": "KONGSBERG and Vard team up to pursue standardised vessels program in Norway -KONGSBERG and Fincantieri to jointly pursue international opportunities for Vanguard vessels",
@@ -166,8 +173,8 @@
           "material": false
         },
         {
-          "title": "KONGSBERG signs Naval Strike Missile contract for delivery to Australia",
-          "link": "https://newsweb.oslobors.no/message/688233",
+          "title": "KONGSBERG har signert kontrakt for Naval Strike Missile for leveranse til Australia ",
+          "link": "https://newsweb.oslobors.no/message/688234",
           "source": "Oslo Børs Newsweb",
           "published": "2026-12-07",
           "material": false
@@ -180,7 +187,7 @@
           "material": false
         }
       ],
-      "material": true
+      "material": false
     },
     {
       "name": "Mastercard",
@@ -227,36 +234,36 @@
       "name": "Microsoft",
       "items": [
         {
+          "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
+          "link": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093010923.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-20",
+          "material": false
+        },
+        {
+          "title": "Opinion: AI Will Be “30, 40% of IT Budgets,” per Dan Ives. Microsoft Collects; Salesforce Has to Fight",
+          "link": "https://www.tikr.com/blog/opinion-ai-will-be-30-40-of-it-budgets-per-dan-ives-microsoft-collects-salesforce-has-to-fight?ref=yahoofinance&tlnk=yf-261220-r465m5vv&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-20",
+          "material": false
+        },
+        {
+          "title": "Microsoft and National Grid at odds over UK data centre rules",
+          "link": "https://uk.finance.yahoo.com/news/microsoft-national-grid-odds-over-063000940.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-20",
+          "material": false
+        },
+        {
+          "title": "Microsoft has a $33 billion business investors may overlook",
+          "link": "https://www.thestreet.com/investing/microsoft-has-a-33-billion-business-investors-may-overlook?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-20",
+          "material": false
+        },
+        {
           "title": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
           "link": "https://247wallst.com/investing/2026/12/19/satya-nadella-sold-half-his-microsoft-stock-for-285-million-in-2021-weeks-before-washingtons-7-capital-gains-tax-a-66-year-old-with-2500-shares-can-sell-half-and-owe-the-state-0/?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-19",
-          "material": false
-        },
-        {
-          "title": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace",
-          "link": "https://www.tikr.com/blog/rumors-say-sam-might-get-replaced-at-openai-per-gary-marcus-microsoft-holders-should-brace?ref=yahoofinance&tlnk=yf-261219-wpr9x8wx&.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-19",
-          "material": false
-        },
-        {
-          "title": "Chevron Is Up 28.7% in 2026. Texas Just Cleared Its 2.67-Gigawatt Microsoft Power Plant",
-          "link": "https://www.tikr.com/blog/chevron-is-up-28-7-in-2026-texas-just-cleared-its-2-67-gigawatt-microsoft-power-plant?ref=yahoofinance&tlnk=yf-261219-cffpqm28&.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-19",
-          "material": false
-        },
-        {
-          "title": "Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do",
-          "link": "https://www.tikr.com/blog/apple-is-doing-nothing-in-ai-and-still-led-big-tech-this-year-microsofts-capex-has-some-explaining-to-do?ref=yahoofinance&tlnk=yf-261219-8rfjrhcq&.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-19",
-          "material": false
-        },
-        {
-          "title": "Opinion: “99% of the Population” Will Barely Feel AI, per Elad Gil. So Who Pays for Microsoft’s Build?",
-          "link": "https://www.tikr.com/blog/elad-gil-99-percent-ai-unaffected-microsoft-capex?ref=yahoofinance&tlnk=yf-261219-wj54m4v3&.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-19",
           "material": false
