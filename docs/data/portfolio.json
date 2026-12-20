@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:15:33.244293+00:00",
+  "generated_at": "2026-12-20T16:16:54.952257+00:00",
   "composition": [
     {
       "label": "KLP AksjeGlobal Indeks P",
@@ -450,7 +450,7 @@
     "note": "A 10% tax deduction on the amount deposited in the calendar year (not the account balance), capped at 27,500 NOK deposited per year (2,750 NOK deduction) and 300,000 NOK total balance. Lost entirely for any year the account holder owns residential property. Not a return on the account \u2014 it's a tax credit."
   },
   "realized_gains": {
-    "blended_return_pct": 1.63,
+    "blended_return_pct": 1.45,
     "by_ticker": [
       {
         "ticker": "KOG.OL",
@@ -481,14 +481,6 @@
         "realized_return_pct": 22.69,
         "still_held": false,
         "period_held": "Held 2 mo"
-      },
-      {
-        "ticker": "V",
-        "name": "Visa",
-        "realized_return_pct": 19.41,
-        "still_held": true,
-        "period_held": "Held 1 yr 7 mo",
-        "pct_of_position_sold": 16
       },
       {
         "ticker": "SATS.OL",
