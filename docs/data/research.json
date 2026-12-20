@@ -2,6 +2,8 @@
   "writeups": [
     {
       "file": "Nordea.md",
+      "type": "research",
+      "summary": "",
       "title": "Nordea – priced as if buybacks never come back",
       "company": "Nordea Bank Abp",
       "ticker": "NDA SE (Nasdaq Stockholm; Yahoo NDA-SE.ST)",
@@ -10,7 +12,7 @@
       "currency": "SEK",
       "price_at_writing": "175.65",
       "method": "Residual income / Total payout (DDM) / P/B–ROE regression vs Nordic peers / P/E vs peer median",
-      "owned": false
+      "owned": true
     }
   ]
 }

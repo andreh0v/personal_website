@@ -648,3 +648,9 @@ body.home { background: var(--paper); }
 .research-body { max-width: 720px; line-height: 1.7; }
 .research-body h2 { margin-top: 32px; }
 .research-disclaimer { margin-top: 40px; }
+.research-body img { max-width: 100%; height: auto; display: block; margin: 20px 0; border: 1px solid var(--line); }
+.research-body table { margin: 16px 0; }
+.post-list { list-style: none; padding: 0; margin: 0; }
+.post-list li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.post-date { font-family: var(--mono); font-size: 0.85rem; color: var(--ink-soft); margin-right: 12px; }
+.post-summary { display: block; color: var(--ink-soft); margin-top: 4px; }

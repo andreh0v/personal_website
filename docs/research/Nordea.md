@@ -42,9 +42,9 @@ Four valuation methods are weighted 35/35/20/10:
 
 Monte Carlo (50,000 runs): median 197, 10th–90th percentile 157–238, 5th percentile 144. Fair value comes out below today's price in 24% of runs.
 
-![Football field: value range per method](../research/nordea_football_field.png)
+![Football field: value range per method](research/img/nordea_football_field.png)
 
-![Monte Carlo: EPS and ROE paths and fair-value distribution](../research/nordea_mc_chart.png)
+![Monte Carlo: EPS and ROE paths and fair-value distribution](research/img/nordea_mc_chart.png)
 
 
 **Sensitivity (change in base fair value):**

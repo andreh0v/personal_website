@@ -583,31 +583,67 @@ async function renderResearchPage() {
   let index;
   try { index = await fetchJSON("data/research.json"); } catch (e) { index = { writeups: [] }; }
   const fmtDate = (iso) => (iso || "").split("-").reverse().join(".");
+  const link = (w) => `research.html?w=${encodeURIComponent(w.file)}`;
   const file = new URLSearchParams(location.search).get("w");
   const entry = index.writeups.find((w) => w.file === file);
 
   if (entry) {
+    const isNote = entry.type === "note";
     const md = await fetchText(`research/${encodeURIComponent(entry.file)}`);
     const html = window.DOMPurify ? DOMPurify.sanitize(marked.parse(md)) : escapeHtml(md);
-    root.innerHTML = `
-      <p class="section-note"><a href="research.html">← All research</a></p>
-      <h2>${escapeHtml(entry.title)}${entry.owned ? '<span class="badge">owned</span>' : ""}</h2>
-      <p class="research-meta">${escapeHtml(entry.company)} (${escapeHtml(entry.ticker)}) · ${fmtDate(entry.date)} ·
+    const meta = isNote
+      ? `${fmtDate(entry.date)}`
+      : `${escapeHtml(entry.company)} (${escapeHtml(entry.ticker)}) · ${fmtDate(entry.date)} ·
         my research puts fair value at <strong>${escapeHtml(entry.fair_value)} ${escapeHtml(entry.currency)}</strong>
-        (price when written: ${escapeHtml(entry.price_at_writing)} ${escapeHtml(entry.currency)}; ${escapeHtml(entry.method)})</p>
+        (price when written: ${escapeHtml(entry.price_at_writing)} ${escapeHtml(entry.currency)}; ${escapeHtml(entry.method)})`;
+    document.title = `${entry.title} — Fredrik-André Hov Bertelsen`;
+    root.innerHTML = `
+      <p class="section-note"><a href="research.html">← All posts</a></p>
+      <h2>${escapeHtml(entry.title)}${entry.owned ? '<span class="badge">owned</span>' : ""}</h2>
+      <p class="research-meta">${meta}</p>
       <article class="research-body">${html}</article>`;
+    if (isNote) document.querySelector(".research-disclaimer").hidden = true;
     return;
   }
+
+  const research = index.writeups.filter((w) => w.type !== "note");
+  const notes = index.writeups.filter((w) => w.type === "note");
   if (!index.writeups.length) {
-    root.innerHTML = '<p>The first write-ups are coming in early 2027.</p>';
+    root.innerHTML = '<p>The first posts are coming in early 2027.</p>';
     return;
   }
-  root.innerHTML = `<div class="table-scroll"><table>
+  let out = "";
+  if (research.length) {
+    out += `<h2>Equity research</h2><div class="table-scroll"><table>
     <thead><tr><th>Date</th><th>Company</th><th class="num">My fair value</th><th class="num">Price when written</th><th>Method</th></tr></thead>
-    <tbody>${index.writeups.map((w) => `<tr>
+    <tbody>${research.map((w) => `<tr>
       <td class="num" style="text-align:left">${fmtDate(w.date)}</td>
-      <td><a href="research.html?w=${encodeURIComponent(w.file)}">${escapeHtml(w.company)}</a>${w.owned ? '<span class="badge">owned</span>' : ""}</td>
+      <td><a href="${link(w)}">${escapeHtml(w.company)}</a>${w.owned ? '<span class="badge">owned</span>' : ""}</td>
       <td class="num">${escapeHtml(w.fair_value)} ${escapeHtml(w.currency)}</td>
       <td class="num">${escapeHtml(w.price_at_writing)} ${escapeHtml(w.currency)}</td>
       <td>${escapeHtml(w.method)}</td></tr>`).join("")}</tbody></table></div>`;
+  }
+  if (notes.length) {
+    out += `<h2>Notes</h2><ul class="post-list">${notes.map((w) => `<li>
+      <span class="post-date">${fmtDate(w.date)}</span>
+      <a href="${link(w)}">${escapeHtml(w.title)}</a>
+      ${w.summary ? `<span class="post-summary">${escapeHtml(w.summary)}</span>` : ""}</li>`).join("")}</ul>`;
+  }
+  if (!research.length) document.querySelector(".research-disclaimer").hidden = true;
+  root.innerHTML = out;
 }
+
+// Add "Research" to the menu on every page once at least one post is published.
+async function revealResearchNav() {
+  const nav = document.querySelector(".site-nav");
+  if (!nav || nav.querySelector('a[href="research.html"]')) return;
+  try {
+    const index = await fetchJSON("data/research.json");
+    if (!index.writeups || !index.writeups.length) return;
+    const a = document.createElement("a");
+    a.href = "research.html";
+    a.textContent = "Research";
+    nav.appendChild(a);
+  } catch (e) { /* no posts yet */ }
+}
+document.addEventListener("DOMContentLoaded", revealResearchNav);
