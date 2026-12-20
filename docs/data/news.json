@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:59:20.447762+00:00",
+  "generated_at": "2026-12-20T16:15:39.939337+00:00",
   "max_age_days": 21,
   "holdings": [
     {
@@ -26,6 +26,20 @@
       "name": "Alphabet A",
       "items": [
         {
+          "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+          "link": "https://247wallst.com/investing/2026/12/20/amazon-and-google-now-own-about-575-billion-of-anthropic-stock/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-20",
+          "material": false
+        },
+        {
+          "title": "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason Calacanis. Alphabet Needs a Fix for Its Robotaxi Gap",
+          "link": "https://www.tikr.com/blog/waymo-and-uber-might-even-join-forces-and-merge-predicts-jason-calacanis-alphabet-needs-a-fix-for-its-robotaxi-gap?ref=yahoofinance&tlnk=yf-261220-25mcxvcv&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-20",
+          "material": false
+        },
+        {
           "title": "Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win",
           "link": "https://www.marketbeat.com/articles/alphabet-stock-is-lagging-but-its-ai-machine-may-be-built-to-win/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
           "source": "Yahoo Finance",
@@ -42,20 +56,6 @@
         {
           "title": "YouTube Is Alphabet's Most Overlooked Business",
           "link": "https://www.fool.com/investing/2026/12/20/youtube-is-alphabet-s-most-overlooked-business/?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-20",
-          "material": false
-        },
-        {
-          "title": "Anthropic Spends 76% of Its Compute on Training, Google Just 40%, per Morgan Stanley. That’s Great News for Alphabet",
-          "link": "https://www.tikr.com/blog/anthropic-spends-76-of-its-compute-on-training-google-just-40-per-morgan-stanley-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261220-8cp94h7r&.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-20",
-          "material": false
-        },
-        {
-          "title": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
-          "link": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-043005569.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-20",
           "material": false
@@ -131,11 +131,6 @@
       "material": false
     },
     {
-      "name": "Dolphin Drilling",
-      "items": [],
-      "material": false
-    },
-    {
       "name": "Europris",
       "items": [
         {
@@ -193,6 +188,13 @@
       "name": "Mastercard",
       "items": [
         {
+          "title": "Better Payments Stock for 2027: Visa or Mastercard?",
+          "link": "https://www.fool.com/investing/2026/12/20/better-payments-stock-for-2027-visa-or-mastercard/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-20",
+          "material": false
+        },
+        {
           "title": "Mastercard Is Up 16% in a Year. Truist Still Sees Upside",
           "link": "https://www.tikr.com/blog/mastercard-is-up-16-in-a-year-truist-still-sees-upside?ref=yahoofinance&tlnk=yf-261219-8pwq64xp&.tsrc=rss",
           "source": "Yahoo Finance",
@@ -218,13 +220,6 @@
           "link": "https://www.fool.com/coverage/better-buy/2026/12/17/american-express-vs-mastercard-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-18",
-          "material": false
-        },
-        {
-          "title": "Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?",
-          "link": "https://www.fool.com/coverage/charts/2026/12/17/coinbase-global-vs-mastercard-which-financal-stock-has-a-better-revenue-trend/?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-17",
           "material": false
         }
       ],
@@ -348,6 +343,20 @@
       "name": "Visa",
       "items": [
         {
+          "title": "Visa (V) Could Be 76% Overvalued Following Governance Pressure",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-could-76-overvalued-150755802.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-20",
+          "material": false
+        },
+        {
+          "title": "Better Payments Stock for 2027: Visa or Mastercard?",
+          "link": "https://www.fool.com/investing/2026/12/20/better-payments-stock-for-2027-visa-or-mastercard/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-20",
+          "material": false
+        },
+        {
           "title": "BMO Raises Its Visa Target to $485. Is It Still Too Low?",
           "link": "https://www.tikr.com/blog/bmo-raises-its-visa-target-to-485-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261219-4h83282p&.tsrc=rss",
           "source": "Yahoo Finance",
@@ -364,20 +373,6 @@
         {
           "title": "Visa Powers Higher After Earnings Beat; Stock Primed For Agentic Payments",
           "link": "https://finance.yahoo.com/m/d5f5e3bc-9b1d-3f7d-9965-bf25ee6a476f/visa-powers-higher-after.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-18",
-          "material": false
-        },
-        {
-          "title": "Visa (V) Reaches 1 Billion Tap To Phone Payments As AI Commerce Scales",
-          "link": "https://finance.yahoo.com/technology/ai/articles/visa-v-reaches-1-billion-042319707.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-18",
-          "material": false
-        },
-        {
-          "title": "How Investors Are Reacting To Visa (V) AI Payments Expansion",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-visa-v-ai-031952731.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-18",
           "material": false
