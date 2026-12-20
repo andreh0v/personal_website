@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:17:00.481261+00:00",
+  "generated_at": "2026-12-20T16:41:37.407482+00:00",
   "max_age_days": 21,
   "holdings": [
     {
@@ -26,6 +26,13 @@
       "name": "Alphabet A",
       "items": [
         {
+          "title": "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
+          "link": "https://www.tikr.com/blog/opinion-what-youtube-did-to-netflix-meta-may-do-to-youtube-per-scott-galloway-thats-a-big-risk-for-alphabet?ref=yahoofinance&tlnk=yf-261220-qjc95gvh&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-20",
+          "material": false
+        },
+        {
           "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
           "link": "https://247wallst.com/investing/2026/12/20/amazon-and-google-now-own-about-575-billion-of-anthropic-stock/?.tsrc=rss",
           "source": "Yahoo Finance",
@@ -49,13 +56,6 @@
         {
           "title": "Berkshire Hathaway Owns Alphabet. Here's Why Warren Buffett's Successor Might Buy More.",
           "link": "https://www.fool.com/investing/2026/12/20/berkshire-hathaway-owns-alphabet-heres-why-warren-buffetts-successor-might-buy-more/?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-20",
-          "material": false
-        },
-        {
-          "title": "YouTube Is Alphabet's Most Overlooked Business",
-          "link": "https://www.fool.com/investing/2026/12/20/youtube-is-alphabet-s-most-overlooked-business/?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-20",
           "material": false
