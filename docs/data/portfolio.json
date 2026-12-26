@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:37:41.095969+00:00",
+  "generated_at": "2026-12-26T23:56:12.330353+00:00",
   "composition": [
     {
       "label": "KLP AksjeGlobal Indeks P",
@@ -482,61 +482,61 @@
         "year": 1,
         "return_pct": 16.4,
         "return_after_tax_pct": 15.0,
-        "deposits_stopped": false
+        "deposit": "full"
       },
       {
         "year": 2,
         "return_pct": 11.2,
         "return_after_tax_pct": 9.8,
-        "deposits_stopped": false
+        "deposit": "full"
       },
       {
         "year": 3,
         "return_pct": 9.5,
         "return_after_tax_pct": 8.1,
-        "deposits_stopped": false
+        "deposit": "full"
       },
       {
         "year": 4,
         "return_pct": 8.6,
         "return_after_tax_pct": 7.2,
-        "deposits_stopped": false
+        "deposit": "full"
       },
       {
         "year": 5,
         "return_pct": 8.1,
         "return_after_tax_pct": 6.7,
-        "deposits_stopped": false
+        "deposit": "full"
       },
       {
         "year": 6,
         "return_pct": 7.8,
         "return_after_tax_pct": 6.4,
-        "deposits_stopped": false
+        "deposit": "full"
       },
       {
         "year": 7,
         "return_pct": 7.5,
         "return_after_tax_pct": 6.1,
-        "deposits_stopped": false
+        "deposit": "full"
       },
       {
         "year": 8,
         "return_pct": 7.3,
         "return_after_tax_pct": 6.0,
-        "deposits_stopped": false
+        "deposit": "full"
       },
       {
         "year": 9,
         "return_pct": 6.6,
         "return_after_tax_pct": 5.2,
-        "deposits_stopped": false
+        "deposit": "partial"
       },
       {
         "year": 10,
         "return_pct": 6.3,
         "return_after_tax_pct": 5.0,
-        "deposits_stopped": true
+        "deposit": "none"
       }
     ]
   },
@@ -549,7 +549,7 @@
       "via_funds_pct": 0.83
     },
     {
-      "label": "Alphabet A",
+      "label": "Alphabet (A and C shares)",
       "pct": 5.7,
       "kind": "company",
       "direct_pct": 3.62,
@@ -612,43 +612,8 @@
       "via_funds_pct": 0.2
     },
     {
-      "label": "Norbit",
-      "pct": 1.42,
-      "kind": "company",
-      "direct_pct": 1.42,
-      "via_funds_pct": 0.0
-    },
-    {
-      "label": "Broadcom",
-      "pct": 1.24,
-      "kind": "company",
-      "direct_pct": 0.0,
-      "via_funds_pct": 1.24
-    },
-    {
-      "label": "Meta Platforms",
-      "pct": 1.15,
-      "kind": "company",
-      "direct_pct": 0.0,
-      "via_funds_pct": 1.15
-    },
-    {
-      "label": "DNB Bank",
-      "pct": 0.99,
-      "kind": "company",
-      "direct_pct": 0.65,
-      "via_funds_pct": 0.34
-    },
-    {
-      "label": "Mowi",
-      "pct": 0.91,
-      "kind": "company",
-      "direct_pct": 0.83,
-      "via_funds_pct": 0.08
-    },
-    {
-      "label": "Other companies (outside top 15)",
-      "pct": 5.56,
+      "label": "Other companies (outside top 10)",
+      "pct": 11.27,
       "kind": "group"
     },
     {

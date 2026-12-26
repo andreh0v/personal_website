@@ -356,7 +356,8 @@ async function renderPortfolioPage() {
       </tr>`).join("");
     document.getElementById("composition-note").textContent = (compState.view === "lookthrough"
       ? "Funds opened up: each equity fund's top 10 holdings (Yahoo Finance / Morningstar, can be a few months old) " +
-        "are added to the shares I own directly. Top 15 companies shown. High-yield funds and cash are unchanged."
+        "are added to the shares I own directly. Top 10 companies shown, since only each fund's top 10 is known. " +
+        "Share classes of one company (Alphabet A and C) are counted together. High-yield funds and cash are unchanged."
       : "All holdings plus cash and savings. Positions under 2% are grouped.") +
       (compState.excludeCash ? " Cash excluded; the rest rescaled to 100%." : "");
   };
@@ -456,6 +457,10 @@ async function renderPortfolioPage() {
   // return each year for someone depositing the maximum, shrinking as the balance grows.
   const ex = portfolio.bsu_example;
   if (ex && ex.rows.length) {
+    // Footnote markers for years where the 300,000 NOK limit cuts the deposit.
+    const mark = (r) => (r.deposit === "partial" ? "*" : r.deposit === "none" ? "**" : "");
+    const partial = ex.rows.find((r) => r.deposit === "partial");
+    const none = ex.rows.find((r) => r.deposit === "none");
     const el = document.getElementById("bsu-example");
     el.style.display = "block";
     el.innerHTML = `
@@ -465,11 +470,15 @@ async function renderPortfolioPage() {
         less as the balance grows, and it stops when deposits stop (300,000 NOK limit, or after the year you turn 33).
         Interest is taxed at 22%; the deduction isn't.</p>
       <div class="table-scroll"><table class="bsu-table">
-        <thead><tr><th>Year</th>${ex.rows.map((r) => `<th class="num">${r.year}</th>`).join("")}</tr></thead>
+        <thead><tr><th>Year</th>${ex.rows.map((r) => `<th class="num">${r.year}${mark(r)}</th>`).join("")}</tr></thead>
         <tbody>
           <tr><td>Return incl. tax benefit</td>${ex.rows.map((r) => `<td class="num">${r.return_pct.toFixed(1)}%</td>`).join("")}</tr>
           <tr><td>After 22% tax on interest</td>${ex.rows.map((r) => `<td class="num">${r.return_after_tax_pct.toFixed(1)}%</td>`).join("")}</tr>
-        </tbody></table></div>`;
+        </tbody></table></div>
+      <p class="section-note">${partial ? `* Year ${partial.year}: only part of the 27,500 NOK fits under the 300,000 NOK
+        limit, so the tax benefit is smaller. ` : ""}${none ? `** Year ${none.year} onwards: no more deposits, so no tax
+        benefit; the return is just the interest. ` : ""}This assumes interest counts towards the 300,000 NOK limit. If only
+        deposits count, the full benefit lasts one to two years longer (deposits would reach the limit in year 11).</p>`;
   }
 
   document.getElementById("realized-row").innerHTML = portfolio.realized_gains.by_ticker.map((r) => `
