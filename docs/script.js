@@ -293,40 +293,84 @@ async function renderPortfolioPage() {
     }).join("");
     document.getElementById("growth-note").textContent =
       `Up to ${perf.as_of.split("-").reverse().join(".")}. My figures are Nordnet's time-weighted returns and ` +
-      "volatility for the Nordnet accounts, so deposits and withdrawals don't distort them. Benchmarks are total-return " +
-      `indices over the same windows, in NOK. Sharpe = (CAGR − ${perf.risk_free_pct}% NOK short rate) / volatility.`;
+      "volatility for the Nordnet accounts (including high-yield funds and uninvested cash; not BSU, the savings " +
+      "account or the fund at DNB), so deposits and withdrawals don't distort them. Benchmarks are total-return " +
+      "indices over the same windows, in NOK. Sharpe = (CAGR − risk-free rate) / volatility, with the risk-free rate " +
+      "the average 3-month Norwegian government bill yield over each period (" +
+      periods.map((p) => `${p.years}y: ${p.risk_free_pct.toFixed(2)}%`).join(", ") + "). " +
+      "Sharpe treats ups and downs alike, so it can understate the crash risk in high-yield bonds.";
+    const src = document.createElement("a");
+    src.href = perf.risk_free_source_url; src.target = "_blank"; src.rel = "noopener";
+    src.textContent = "Source: Norges Bank";
+    document.getElementById("growth-note").append(" ", src, ".");
     document.getElementById("growth-section").style.display = "block";
   }
 
+  // Composition: "Direct holdings" (what I own) or "Look-through" (funds opened up into the
+  // companies they hold), optionally without cash. Both lists come ready-made from
+  // portfolio.json; excluding cash just drops the cash rows and rescales the rest to 100%.
   const compPalette = ["#1f4d3f", "#7f9c8f", "#a3702c", "#4a5164", "#c2b280", "#8a2e2e", "#5b7a99", "#9fae7e", "#c9a66b", "#6b8e7f"];
-  new Chart(document.getElementById("composition-chart"), {
-    type: "doughnut",
-    data: {
-      labels: portfolio.composition.map((c) => c.label),
-      datasets: [{
-        data: portfolio.composition.map((c) => c.pct),
-        backgroundColor: portfolio.composition.map((_, i) => compPalette[i % compPalette.length]),
-        borderColor: cssVar("--paper-raised"),
-        borderWidth: 2,
-      }],
-    },
-    options: {
-      responsive: true,
-      plugins: {
-        legend: { display: false },
-        tooltip: { callbacks: { label: (ctx) => `${ctx.label}: ${ctx.parsed.toFixed(1)}%` } },
+  const compState = { view: "direct", excludeCash: false };
+  let compChart = null;
+  const compItems = () => {
+    let items = compState.view === "lookthrough" && portfolio.lookthrough ? portfolio.lookthrough : portfolio.composition;
+    if (compState.excludeCash) {
+      items = items.filter((c) => c.kind !== "cash");
+      const total = items.reduce((s, c) => s + c.pct, 0);
+      items = items.map((c) => ({ ...c, pct: c.pct / total * 100,
+        direct_pct: c.direct_pct === undefined ? undefined : c.direct_pct / total * 100,
+        via_funds_pct: c.via_funds_pct === undefined ? undefined : c.via_funds_pct / total * 100 }));
+    }
+    return items;
+  };
+  const renderComposition = () => {
+    const items = compItems();
+    if (compChart) compChart.destroy();
+    compChart = new Chart(document.getElementById("composition-chart"), {
+      type: "doughnut",
+      data: {
+        labels: items.map((c) => c.label),
+        datasets: [{
+          data: items.map((c) => c.pct),
+          backgroundColor: items.map((_, i) => compPalette[i % compPalette.length]),
+          borderColor: cssVar("--paper-raised"),
+          borderWidth: 2,
+        }],
       },
-    },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { display: false },
+          tooltip: { callbacks: { label: (ctx) => `${ctx.label}: ${ctx.parsed.toFixed(1)}%` } },
+        },
+      },
+    });
+    const split = (c) => c.kind === "company" && c.via_funds_pct > 0.005
+      ? `<span class="comp-split">${c.direct_pct > 0.005 ? `${c.direct_pct.toFixed(1)}% direct + ` : ""}${c.via_funds_pct.toFixed(1)}% via funds</span>` : "";
+    document.querySelector("#composition-table thead th").textContent =
+      compState.view === "lookthrough" ? "Company or group" : "Holding";
+    document.querySelector("#composition-table tbody").innerHTML = items.map((c) => `
+      <tr>
+        <td>${escapeHtml(c.label)}${split(c)}</td>
+        <td class="num">${c.pct.toFixed(1)}%</td>
+      </tr>`).join("");
+    document.getElementById("composition-note").textContent = (compState.view === "lookthrough"
+      ? "Funds opened up: each equity fund's top 10 holdings (Yahoo Finance / Morningstar, can be a few months old) " +
+        "are added to the shares I own directly. Top 15 companies shown. High-yield funds and cash are unchanged."
+      : "All holdings plus cash and savings. Positions under 2% are grouped.") +
+      (compState.excludeCash ? " Cash excluded; the rest rescaled to 100%." : "");
+  };
+  document.querySelectorAll(".comp-controls .toggle button").forEach((btn) => btn.addEventListener("click", () => {
+    compState.view = btn.dataset.view;
+    document.querySelectorAll(".comp-controls .toggle button").forEach((b) => b.classList.toggle("active", b === btn));
+    renderComposition();
+  }));
+  document.getElementById("comp-exclude-cash").addEventListener("change", (e) => {
+    compState.excludeCash = e.target.checked;
+    renderComposition();
   });
-
-  document.querySelector("#composition-table tbody").innerHTML = portfolio.composition.map((c) => `
-    <tr>
-      <td>${escapeHtml(c.label)}</td>
-      <td class="num">${c.pct.toFixed(1)}%</td>
-    </tr>
-  `).join("");
-  document.getElementById("composition-note").textContent =
-    "All holdings plus cash and savings. Positions under 2% are grouped.";
+  if (!portfolio.lookthrough) document.querySelector(".comp-controls .toggle").hidden = true;
+  renderComposition();
 
   new Chart(document.getElementById("value-chart"), {
     type: "line",
@@ -361,12 +405,13 @@ async function renderPortfolioPage() {
     if (!rows.length) return "";
     const share = rows.reduce((s, h) => s + h.pct_of_portfolio, 0);
     return `
-      <tr class="account-row"><td>${escapeHtml(account)}</td><td class="num">${share.toFixed(1)}%</td><td></td></tr>
+      <tr class="account-row"><td>${escapeHtml(account)}</td><td class="num">${share.toFixed(1)}%</td><td></td><td></td></tr>
       ${rows.map((h) => `
         <tr>
           <td>${escapeHtml(h.name)}${h.as_of ? `<span class="badge">last updated ${fmtDate(h.as_of)}</span>` : ""}</td>
           <td class="num">${h.pct_of_portfolio.toFixed(1)}%</td>
           <td class="num ${gainClass(h.unrealized_gain_pct)}">${fmtPct(h.unrealized_gain_pct)}</td>
+          <td class="num ${gainClass(h.one_year_return_pct)}">${h.one_year_return_pct === null || h.one_year_return_pct === undefined ? "—" : fmtPct(h.one_year_return_pct)}</td>
         </tr>`).join("")}`;
   }).join("");
 
@@ -406,6 +451,25 @@ async function renderPortfolioPage() {
     document.getElementById("bsu-note").innerHTML = `
       <strong>BSU tax benefit</strong><br>${escapeHtml(bsu.note)}
     `;
+  }
+  // General example (never my own balance): how much the 10% deduction adds to the
+  // return each year for someone depositing the maximum, shrinking as the balance grows.
+  const ex = portfolio.bsu_example;
+  if (ex && ex.rows.length) {
+    const el = document.getElementById("bsu-example");
+    el.style.display = "block";
+    el.innerHTML = `
+      <h3>How the BSU tax benefit fades: an example</h3>
+      <p class="section-note">A saver depositing the maximum 27,500 NOK at the start of each year at ${ex.interest_rate_pct}%
+        interest. Return = (interest + tax deduction) / balance. The deduction is a fixed 2,750 NOK a year, so it matters
+        less as the balance grows, and it stops when deposits stop (300,000 NOK limit, or after the year you turn 33).
+        Interest is taxed at 22%; the deduction isn't.</p>
+      <div class="table-scroll"><table class="bsu-table">
+        <thead><tr><th>Year</th>${ex.rows.map((r) => `<th class="num">${r.year}</th>`).join("")}</tr></thead>
+        <tbody>
+          <tr><td>Return incl. tax benefit</td>${ex.rows.map((r) => `<td class="num">${r.return_pct.toFixed(1)}%</td>`).join("")}</tr>
+          <tr><td>After 22% tax on interest</td>${ex.rows.map((r) => `<td class="num">${r.return_after_tax_pct.toFixed(1)}%</td>`).join("")}</tr>
+        </tbody></table></div>`;
   }
 
   document.getElementById("realized-row").innerHTML = portfolio.realized_gains.by_ticker.map((r) => `

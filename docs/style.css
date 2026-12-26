@@ -660,3 +660,13 @@ body.home { background: var(--paper); }
 .changelog-day ul { margin: 6px 0 0; padding-left: 18px; }
 .changelog-day li { margin: 4px 0; }
 .changelog-day .badge { margin-left: 0; margin-right: 4px; }
+
+/* Composition switch */
+.comp-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0 0 12px; }
+.toggle { display: inline-flex; border: 1px solid var(--line); }
+.toggle button { font-family: var(--mono); font-size: 0.8rem; padding: 6px 12px; border: 0;
+  background: transparent; color: var(--ink-soft); cursor: pointer; }
+.toggle button.active { background: var(--ink); color: var(--paper); }
+.comp-filter { font-family: var(--mono); font-size: 0.8rem; color: var(--ink-soft); cursor: pointer; }
+.comp-split { display: block; font-size: 0.75rem; color: var(--ink-soft); }
+.bsu-table td:first-child { white-space: nowrap; }

@@ -46,9 +46,16 @@
     </div>
     <div>
       <h2>Composition</h2>
+      <div class="comp-controls">
+        <div class="toggle" role="group" aria-label="Composition view">
+          <button type="button" data-view="direct" class="active">Direct holdings</button>
+          <button type="button" data-view="lookthrough">Look-through</button>
+        </div>
+        <label class="comp-filter"><input type="checkbox" id="comp-exclude-cash"> Exclude cash</label>
+      </div>
       <div class="table-scroll">
         <table id="composition-table">
-          <thead><tr><th>Bucket</th><th class="num">% of total</th></tr></thead>
+          <thead><tr><th>Holding</th><th class="num">% of total</th></tr></thead>
           <tbody></tbody>
         </table>
       </div>
@@ -89,13 +96,16 @@
             <tr>
               <th>Holding</th>
               <th class="num">% of portfolio</th>
-              <th class="num">Return</th>
+              <th class="num">My return</th>
+              <th class="num">Holding, 1y</th>
             </tr>
           </thead>
           <tbody></tbody>
         </table>
       </div>
-      <p class="section-note">Stocks at live prices; funds at the latest statement date shown.</p>
+      <p class="section-note">My return: unrealized return on what I paid. Holding, 1y: the stock's or fund's own
+        total return over the last 12 months in NOK (dividends included), whenever I bought it. Stocks at live prices;
+        funds moved forward daily from the latest statement by their Yahoo Finance price.</p>
     </div>
     <div class="chart-wrap" style="margin-bottom:0;">
       <h2 style="margin-top:0; border:none; padding:0;">Allocation</h2>
@@ -121,6 +131,7 @@
     </table>
   </div>
   <div id="bsu-note" class="bsu-note" style="display:none;"></div>
+  <div id="bsu-example" style="display:none;"></div>
 
   <h2>Realized return to date</h2>
   <div class="summary-row" id="realized-row"></div>

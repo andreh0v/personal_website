@@ -1,4 +1,8 @@
 date,page,change
+2026-12-27,Portfolio,"Composition switch: Direct holdings or Look-through (funds opened up into the top 15 companies I own in total), with an Exclude cash filter."
+2026-12-27,Portfolio,"Each holding shows its own 1-year return next to my return on it."
+2026-12-27,Portfolio,"Sharpe ratio uses the average 3-month Norwegian T-bill rate from Norges Bank for each period, updated automatically."
+2026-12-27,Portfolio,"BSU example showing how the tax benefit fades as a share of the return over time."
 2026-12-27,Site,"Added this changelog, linked from the footer and the home page."
 2026-12-27,Home,"Currently optimising: recovery while preparing for 2027."
 2026-12-26,Portfolio,"Funds now update daily from Yahoo Finance prices instead of being frozen at the last Nordnet statement."
