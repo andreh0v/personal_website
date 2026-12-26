@@ -654,3 +654,9 @@ body.home { background: var(--paper); }
 .post-list li { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .post-date { font-family: var(--mono); font-size: 0.85rem; color: var(--ink-soft); margin-right: 12px; }
 .post-summary { display: block; color: var(--ink-soft); margin-top: 4px; }
+
+/* Changelog */
+.changelog-day { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.changelog-day ul { margin: 6px 0 0; padding-left: 18px; }
+.changelog-day li { margin: 4px 0; }
+.changelog-day .badge { margin-left: 0; margin-right: 4px; }

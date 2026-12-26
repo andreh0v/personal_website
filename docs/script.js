@@ -99,6 +99,13 @@ async function renderHomePage() {
         books.map((b) => `${b.title.trim()}, ${b.author.trim()}`).join(" · ");
     }
   } catch (e) { /* leave placeholder */ }
+  try {
+    const latest = (await loadChangelog())[0];
+    if (latest) {
+      document.getElementById("note-changelog").innerHTML =
+        `${latest.date.split("-").reverse().join(".")}: ${escapeHtml(latest.change)} <a href="changelog.html">All updates →</a>`;
+    }
+  } catch (e) { /* leave placeholder */ }
 }
 
 // ---------- Code & Projects page ----------
@@ -574,6 +581,28 @@ async function renderReadingPage() {
     reading.length ? `<div class="timeline-section"><h2>Currently reading</h2>${reading.map(item).join("")}</div>` : "",
     finished.length ? `<div class="timeline-section"><h2>Good reads</h2>${finished.map(item).join("")}</div>` : "",
   ].join("");
+}
+
+// ---------- Changelog page ----------
+
+async function loadChangelog() {
+  return parseCSV(await fetchText("data/changelog.csv"))
+    .map((r) => Object.fromEntries(Object.entries(r).map(([k, v]) => [k, (v || "").trim()])))
+    .filter((r) => r.date && r.change)
+    .sort((a, b) => b.date.localeCompare(a.date));
+}
+
+async function renderChangelogPage() {
+  const root = document.getElementById("changelog-root");
+  const fmtDate = (iso) => iso.split("-").reverse().join(".");
+  const rows = await loadChangelog();
+  const byDate = {};
+  rows.forEach((r) => { (byDate[r.date] = byDate[r.date] || []).push(r); });
+  root.innerHTML = Object.keys(byDate).map((d) => `
+    <div class="changelog-day">
+      <div class="post-date">${fmtDate(d)}</div>
+      <ul>${byDate[d].map((r) => `<li>${r.page ? `<span class="badge">${escapeHtml(r.page)}</span> ` : ""}${escapeHtml(r.change)}</li>`).join("")}</ul>
+    </div>`).join("");
 }
 
 // ---------- Research page ----------
