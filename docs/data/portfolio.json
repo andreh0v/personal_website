@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:31:20.396319+00:00",
+  "generated_at": "2026-12-27T21:45:43.196114+00:00",
   "composition": [
     {
       "label": "KLP AksjeGlobal Indeks P",
@@ -306,7 +306,7 @@
       "account": "ASK",
       "pct_of_portfolio": 0.49,
       "unrealized_gain_pct": 10.37,
-      "one_year_return_pct": -9.33,
+      "one_year_return_pct": -9.27,
       "as_of": null
     },
     {

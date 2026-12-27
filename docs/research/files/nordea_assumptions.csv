@@ -1,0 +1,172 @@
+section,key,value,source_or_note
+data,ticker,NDA SE,
+data,exchange,Nasdaq Stockholm,
+data,yahoo_ticker,NDA-SE.ST,
+data,price,175.65,Nasdaq Stockholm close
+data,price_date,2026-12-20,
+data,eursek,11.283,ECB reference rate
+data,eurnok,10.7,ECB reference rate
+data,eurdkk,7.4756,ECB reference rate
+data,fx_date,2026-12-18,
+data,report,Q3 2026 interim report (15 Oct 2026),
+data,nii_9m,5337,Q3 2026 interim report (15 Oct 2026)
+data,fees_9m,2602,Q3 2026 interim report (15 Oct 2026)
+data,ins_9m,226,Q3 2026 interim report (15 Oct 2026)
+data,fv_9m,705,Q3 2026 interim report (15 Oct 2026)
+data,oth_9m,40,Q3 2026 interim report (15 Oct 2026)
+data,costs_9m,4091,Q3 2026 interim report (15 Oct 2026)
+data,oneoff_9m,190,Q3 2026 interim report (15 Oct 2026)
+data,ll_9m,36,Q3 2026 interim report (15 Oct 2026)
+data,tax_9m,1080,Q3 2026 interim report (15 Oct 2026)
+data,nii_q3,1799,Q3 2026 interim report (15 Oct 2026)
+data,ll_q3,74,Q3 2026 interim report (15 Oct 2026)
+data,np_q3,1181,Q3 2026 interim report (15 Oct 2026)
+data,loans_sep,399600,Q3 2026 interim report (15 Oct 2026)
+data,dep_sep,259000,Q3 2026 interim report (15 Oct 2026)
+data,equity_sep,31300,Q3 2026 interim report (15 Oct 2026)
+data,cet1_sep,25871,Q3 2026 interim report (15 Oct 2026)
+data,rea_sep,163901,Q3 2026 interim report (15 Oct 2026)
+data,cet1_req,0.139,Q3 2026 interim report (15 Oct 2026)
+data,shares_sep,3392.2,Q3 2026 interim report (15 Oct 2026)
+data,nim_q3,0.0153,Q3 2026 interim report (15 Oct 2026)
+data,midyear_div,0.34,Q3 2026 interim report (15 Oct 2026)
+data,ecb,0.0275,ECB decision 17 Dec 2026
+data,riksbank,0.02,"Riksbank, held 16 Dec 2026"
+data,norges,0.045,"Norges Bank, Dec 2026"
+data,nii_sens_50bp,225,Nordea Q3 2026 investor presentation
+data,equity_2025_after_div,29103.36,"Q4 2025 report: equity 32,400 less 2025 final dividend"
+data,low_52w,153.85,
+data,high_52w,205.0,
+q4_2026_estimate,loan_g,0.01,Q4 2026 estimate from the Q3 run-rate
+q4_2026_estimate,nii_chg,0.005,Q4 2026 estimate from the Q3 run-rate
+q4_2026_estimate,fee_uplift,0.03,Q4 2026 estimate from the Q3 run-rate
+q4_2026_estimate,cost_uplift,0.04,Q4 2026 estimate from the Q3 run-rate
+q4_2026_estimate,ll_bp,8,Q4 2026 estimate from the Q3 run-rate
+q4_2026_estimate,buyback,0,Q4 2026 estimate from the Q3 run-rate
+nim_base_path,2027,0.0153,Base net interest margin before scenario shift
+nim_base_path,2028,0.0153,Base net interest margin before scenario shift
+nim_base_path,2029,0.0154,Base net interest margin before scenario shift
+nim_base_path,2030,0.0155,Base net interest margin before scenario shift
+constants,tax,0.23,
+constants,payout,0.7,
+constants,mgmt_buffer,0.015,
+constants,buyback_price_g,0.05,
+constants,other_income,40,
+scenario:Base,loan_g,0.035,
+scenario:Base,nim_shift,0.0005,
+scenario:Base,fee_g,0.05,
+scenario:Base,cost_g,0.025,
+scenario:Base,loss_bp,11,
+scenario:Base,shock27,0,
+scenario:Base,shock28,0,
+scenario:Base,irb,0.04,
+scenario:Base,restart,2027,
+scenario:Base,fv,1000,
+scenario:Base,coe,0.0975,
+scenario:Base,g,0.03,
+scenario:Bull,loan_g,0.05,
+scenario:Bull,nim_shift,0.0008,
+scenario:Bull,fee_g,0.06,
+scenario:Bull,cost_g,0.022,
+scenario:Bull,loss_bp,7,
+scenario:Bull,shock27,0,
+scenario:Bull,shock28,0,
+scenario:Bull,irb,0.0,
+scenario:Bull,restart,2027,
+scenario:Bull,fv,1100,
+scenario:Bull,coe,0.0925,
+scenario:Bull,g,0.03,
+scenario:Bear,loan_g,0.02,
+scenario:Bear,nim_shift,-0.001,
+scenario:Bear,fee_g,0.03,
+scenario:Bear,cost_g,0.03,
+scenario:Bear,loss_bp,15,
+scenario:Bear,shock27,0,
+scenario:Bear,shock28,0,
+scenario:Bear,irb,0.08,
+scenario:Bear,restart,2028,
+scenario:Bear,fv,850,
+scenario:Bear,coe,0.105,
+scenario:Bear,g,0.025,
+scenario:Rates bite,loan_g,0.01,
+scenario:Rates bite,nim_shift,0.001,
+scenario:Rates bite,fee_g,0.03,
+scenario:Rates bite,cost_g,0.03,
+scenario:Rates bite,loss_bp,22,
+scenario:Rates bite,shock27,0,
+scenario:Rates bite,shock28,0,
+scenario:Rates bite,irb,0.04,
+scenario:Rates bite,restart,2028,
+scenario:Rates bite,fv,900,
+scenario:Rates bite,coe,0.105,
+scenario:Rates bite,g,0.025,
+scenario:Severe,loan_g,0.0,
+scenario:Severe,nim_shift,-0.002,
+scenario:Severe,fee_g,0.0,
+scenario:Severe,cost_g,0.02,
+scenario:Severe,loss_bp,15,
+scenario:Severe,shock27,60,
+scenario:Severe,shock28,30,
+scenario:Severe,irb,0.1,
+scenario:Severe,restart,2029,
+scenario:Severe,fv,700,
+scenario:Severe,coe,0.11,
+scenario:Severe,g,0.02,
+weights,ri,0.35,Weight of each valuation method
+weights,ddm,0.35,Weight of each valuation method
+weights,reg,0.2,Weight of each valuation method
+weights,pe,0.1,Weight of each valuation method
+peer:SEB,country,SE,
+peer:SEB,roe_pct,14.08,stockanalysis.com statistics page
+peer:SEB,pb,1.87,
+peer:SEB,fwd_pe,12.25,
+peer:SEB,date,2026-10-20,
+peer:SEB,include,1,
+peer:Swedbank,country,SE,
+peer:Swedbank,roe_pct,15.02,stockanalysis.com statistics page
+peer:Swedbank,pb,2.16,
+peer:Swedbank,fwd_pe,13.37,
+peer:Swedbank,date,2026-10-20,
+peer:Swedbank,include,1,
+peer:Handelsbanken,country,SE,
+peer:Handelsbanken,roe_pct,12.12,stockanalysis.com statistics page
+peer:Handelsbanken,pb,1.7,
+peer:Handelsbanken,fwd_pe,13.62,
+peer:Handelsbanken,date,2026-11-13,
+peer:Handelsbanken,include,1,
+peer:DNB,country,NO,
+peer:DNB,roe_pct,15.07,stockanalysis.com statistics page
+peer:DNB,pb,1.58,
+peer:DNB,fwd_pe,11.29,
+peer:DNB,date,2026-10-20,
+peer:DNB,include,1,
+peer:Danske Bank,country,DK,
+peer:Danske Bank,roe_pct,13.95,stockanalysis.com statistics page
+peer:Danske Bank,pb,1.67,
+peer:Danske Bank,fwd_pe,10.69,
+peer:Danske Bank,date,2026-10-20,
+peer:Danske Bank,include,1,
+peer:AL Sydbank,country,DK,
+peer:AL Sydbank,roe_pct,10.59,stockanalysis.com statistics page
+peer:AL Sydbank,pb,1.6,
+peer:AL Sydbank,fwd_pe,11.66,
+peer:AL Sydbank,date,2026-12-18,
+peer:AL Sydbank,include,1,
+peer:Jyske Bank,country,DK,
+peer:Jyske Bank,roe_pct,10.29,stockanalysis.com statistics page
+peer:Jyske Bank,pb,1.2,
+peer:Jyske Bank,fwd_pe,12.3,
+peer:Jyske Bank,date,2026-09-24,
+peer:Jyske Bank,include,1,
+peer:SpareBank 1 SMN,country,NO,
+peer:SpareBank 1 SMN,roe_pct,12.7,stockanalysis.com statistics page
+peer:SpareBank 1 SMN,pb,1.65,Price 223.40 (13 Nov 2026) / book value per certificate 135.18 (SMN Q3 2026)
+peer:SpareBank 1 SMN,fwd_pe,11.59,
+peer:SpareBank 1 SMN,date,2026-12-18,
+peer:SpareBank 1 SMN,include,1,
+peer:Ringkjøbing Landbo,country,DK,
+peer:Ringkjøbing Landbo,roe_pct,20.49,stockanalysis.com statistics page
+peer:Ringkjøbing Landbo,pb,3.3,
+peer:Ringkjøbing Landbo,fwd_pe,14.27,
+peer:Ringkjøbing Landbo,date,2026-12-11,
+peer:Ringkjøbing Landbo,include,0,
