@@ -363,6 +363,7 @@ async function renderPortfolioPage() {
   };
   document.querySelectorAll(".comp-controls .toggle button").forEach((btn) => btn.addEventListener("click", () => {
     compState.view = btn.dataset.view;
+    btn.parentElement.dataset.active = btn.dataset.view;   // CSS slides the thumb
     document.querySelectorAll(".comp-controls .toggle button").forEach((b) => b.classList.toggle("active", b === btn));
     renderComposition();
   }));

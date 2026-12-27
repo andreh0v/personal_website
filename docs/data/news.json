@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:56:20.887443+00:00",
+  "generated_at": "2026-12-27T09:31:26.406998+00:00",
   "max_age_days": 21,
   "holdings": [
     {
@@ -57,13 +57,6 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/joint-employer-ruling-require-action-170831090.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "published": "2026-12-26",
-          "material": false
-        },
-        {
-          "title": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
-          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-cancels-45-220707874.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-25",
           "material": false
         }
       ],
