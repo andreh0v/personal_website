@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:06:46.082943+00:00",
+  "generated_at": "2026-12-31T01:52:58.262504+00:00",
   "max_age_days": 21,
   "holdings": [
     {
@@ -19,38 +19,24 @@
       "name": "Alphabet A",
       "items": [
         {
-          "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX?.tsrc=rss",
+          "title": "Google Could Match Nvidia's AI Chip Production in 2027",
+          "link": "https://finance.yahoo.com/technology/ai/articles/google-could-match-nvidias-ai-231510180.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "published": "2026-12-30",
           "material": false
         },
         {
-          "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-          "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html?.tsrc=rss",
+          "title": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
+          "link": "https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "published": "2026-12-30",
           "material": false
         },
         {
-          "title": "Update: US Equities Fall for Second Day as Alphabet Slides After Google Cyberattack",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-second-day-215506467.html?.tsrc=rss",
+          "title": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
+          "link": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-29",
-          "material": false
-        },
-        {
-          "title": "How Google's Gemini hack is a 'double-edged sword' for AI adoption",
-          "link": "https://finance.yahoo.com/video/how-googles-gemini-hack-is-a-double-edged-sword-for-ai-adoption-213755466.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-29",
-          "material": false
-        },
-        {
-          "title": "Hacker Steals Google Gemini AI Code",
-          "link": "https://finance.yahoo.com/video/hacker-steals-google-gemini-ai-213320239.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "published": "2026-12-30",
           "material": false
         }
       ],
@@ -60,10 +46,38 @@
       "name": "Amazon.com",
       "items": [
         {
-          "title": "Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-amzn-looks-cheap-205300172.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "title": "Form 4 Amazon.com Inc For: 30 December",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXpkY3prNHZZRU1BeUw5OTJTdnExclU1aTA1aEt1cDNyQ19leVRrQ2RXdTBfWlp5eDZjUGd0UkY1Q05fcUxaSTRTLTdTUTdlUFpGRXA3N1VLWktpRTBPWjIwWjRtT2N6YjVsUThNZmg0VktweGRubFF1dlRoVzlhRFowMloxRU94N1U1NHRlNV9RczQ3YTNBenAzSEQzZw?oc=5",
+          "source": "Investing.com Canada",
+          "published": "2026-12-30",
+          "material": false
+        },
+        {
+          "title": "Clix Gives Back, Third Annual Clixmas Gifts $848,635 to 1,670 Fans - Amazon.com (NASDAQ:AMZN), Alphabet",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNmxNdWlfWmtJYnd4RDhWTTRiQmt4ZTJ1OFZuVU9GM2dhdVN4dHVYU3FEOFBLSVpfWmp1Nk5lN0lldFVUQlliWjE3WXltQVdSRUdQZXJKR1JoZm1aVGdUczJRaWYxRGJFOThuV0NnWWpIMHA5SnFWalVQd2g1SHRhVnpfZW9DRXZBczZhLWpraW4tOWFCMHd1UzFHWUgxODJCWkVTRUVNMGhZVVI2S0F1SlJUYVlOQVozN2tHX3ZNNGFBRTJfNjdndWtjYzUxN1E0VW5pRTV4WHNoYmNXZDdQT0RwODJ0UQ?oc=5",
+          "source": "Benzinga",
+          "published": "2026-12-30",
+          "material": false
+        },
+        {
+          "title": "Amazon Just Locked Up 20 Years of Nuclear Power. Here's the Stock to Research Before Investing More in AMZN",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWWNxZF9iNmlNdE5NMkY4YXA4MGtQLVZPdXNMcU9PYTQxWjhwaFpCdkk1elRuTWdZTGI4ajhiWk1NYUN0Z3BFeWhMNjNFLXNsbWdXQWpSWFVRaGF3YnExLWpndF9mVGRiQ0MxNkxHQnlyREF6YmNESkFmQTZjS080ZTJCYTVSMlpJNDBScDhIdHRTUjItSHVKSXcza2lxRHNzR0dLSWEyOUthbGZFSzVRbGp5SnhjSFU3ZEpNNDF6TXhnTVNwY2tSNkFwRnNRQ2drZV9oQlByY0I0YzBYVWh2NHl0dw?oc=5",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-30",
+          "material": false
+        },
+        {
+          "title": "AMZN, VZ, T Lead US Companies’ Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVDhxZGp3UE02X0dsLVZBUXNHN1U0YndqT00xQy1iSUt2UTdfRXpJVzNGWUFLYTJscERiekpqNGFfU2JhcE5ZOUhMSXk3Qnh6T1RtdXNCV3hKVGljajFLcDBYVnYxNDlxRWxPWFlWbTcwREV6cm1ZZV9EcFBrb2RPTU9HVmFnakdnU0tJVWxJM1pDUGF0WnJydnpiS2lVSWhwZHVWWkEtSU9uYUw1TXJ4dzl2VlhvM3hWNkptRUNTM1hYMUNXY3pQOERsTGxZbXlFVFVSeA?oc=5",
+          "source": "Stocktwits",
+          "published": "2026-12-30",
+          "material": false
+        },
+        {
+          "title": "Amazon.com (AMZN) Falls 0.0%, GF Value Says Overvalued",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUlWUFVwZGdCX2E4enQzUXcwWGZBNXRmTU1TY0c1TGdyMlJaM3AtNVFISEdiV0FORmlOQTM1Q25uN0ExWXBtYV83LWZ5RnpZbW9BV0lma1Z4TFFfLW80X3EtLUNTNktmak5SMGxsUkdRamNldUN3V0Z5TTNhODQ0SWliTllGWGZGcXIwWllZVDQ?oc=5",
+          "source": "GuruFocus",
+          "published": "2026-12-30",
           "material": false
         }
       ],
@@ -73,38 +87,38 @@
       "name": "ASML Holding",
       "items": [
         {
-          "title": "Here's Why ASML (ASML) Fell More Than Broader Market",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-asml-asml-fell-214504855.html?.tsrc=rss",
+          "title": "ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028",
+          "link": "https://finance.yahoo.com/technology/articles/asml-wins-6-9-billion-215821683.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "published": "2026-12-30",
           "material": false
         },
         {
-          "title": "ASML Is Down 30% From Its June High. What Will It Take to Get Back to $1,950?",
-          "link": "https://www.tikr.com/blog/asml-is-down-30-from-its-june-high-what-will-it-take-to-get-back-to-1950?ref=yahoofinance&tlnk=yf-261229-wc6wgwc2&.tsrc=rss",
+          "title": "SK hynix Will Spend $6.9 Billion on ASML Machines. Can It Afford That?",
+          "link": "https://finance.yahoo.com/technology/articles/sk-hynix-spend-6-9-215710054.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "published": "2026-12-30",
           "material": false
         },
         {
-          "title": "Samsung Stock and ASML Shares Facing the AI Cash Crunch",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-stock-asml-shares-facing-160815473.html?.tsrc=rss",
+          "title": "ASML's Last Regular Stock Split Was in 2000. Here's Whether I Expect Another in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/30/asml-s-last-regular-stock-split-was-in-2000-here-s-whether-i-expect-another-in-2027/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "published": "2026-12-30",
           "material": false
         },
         {
-          "title": "China Is on Track for Record Chip-Tool Imports in 2026, per SemiAnalysis. That Could Make ASML’s 2027 Drop Steeper",
-          "link": "https://www.tikr.com/blog/asml-stock-china-record-chip-tool-imports-2027?ref=yahoofinance&tlnk=yf-261229-46cmw593&.tsrc=rss",
+          "title": "SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies",
+          "link": "https://www.fool.com/investing/2026/12/30/sk-hynix-s-usd7-billion-asml-deal-raises-the-stakes-for-micron-as-ai-memory-race-intensifies/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "published": "2026-12-30",
           "material": false
         },
         {
-          "title": "ASML Has More to Lose in China Than Chipmaking Equipment Sales",
-          "link": "https://www.barchart.com/story/news/9461849/asml-has-more-to-lose-in-china-than-chipmaking-equipment-sales?.tsrc=rss",
+          "title": "How Much ASML Do You Really Get Through 3 ETFs?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/much-asml-really-3-etfs-180755467.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "published": "2026-12-30",
           "material": false
         }
       ],
@@ -137,20 +151,6 @@
           "source": "Oslo Børs Newsweb",
           "published": "2026-12-16",
           "material": false
-        },
-        {
-          "title": "KONGSBERG and Vard team up to pursue standardised vessels program in Norway -KONGSBERG and Fincantieri to jointly pursue international opportunities for Vanguard vessels",
-          "link": "https://newsweb.oslobors.no/message/688507",
-          "source": "Oslo Børs Newsweb",
-          "published": "2026-12-09",
-          "material": false
-        },
-        {
-          "title": "KONGSBERG og VARD samarbeider om standardiserte fartøy i Norge - KONGSBERG og Fincantieri skal i fellesskap forfølge internasjonale muligheter for Vanguard-fartøy",
-          "link": "https://newsweb.oslobors.no/message/688506",
-          "source": "Oslo Børs Newsweb",
-          "published": "2026-12-09",
-          "material": false
         }
       ],
       "material": false
@@ -159,38 +159,38 @@
       "name": "Mastercard",
       "items": [
         {
-          "title": "Own Visa? Mastercard Leans Less On US Shoppers",
-          "link": "https://www.trefis.com/stock/v/articles/639939/own-visa-mastercard-leans-less-on-us-shoppers/2026-12-29?.tsrc=rss",
+          "title": "What Is Putting Mastercard (MA) Back In The Spotlight?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/putting-mastercard-ma-back-spotlight-220708160.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "published": "2026-12-30",
           "material": false
         },
         {
-          "title": "Half Of $2 Million In Mastercard Is Too Much",
-          "link": "https://www.trefis.com/stock/ma/articles/639061/half-of-2-million-in-mastercard-is-too-much/2026-12-28?.tsrc=rss",
+          "title": "Mastercard (MA) Is Betting on AI-Powered Payments. Hedge Funds Are Taking Notice",
+          "link": "https://finance.yahoo.com/technology/ai/articles/mastercard-ma-betting-ai-powered-202317401.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-28",
+          "published": "2026-12-30",
           "material": false
         },
         {
-          "title": "Mastercard Stock Tops 3 High Quality US Large Caps Built For Higher Rates",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stock-tops-3-high-160751369.html?.tsrc=rss",
+          "title": "Mastercard (MA) Sets a $1 Quarterly Dividend for February 2027, Up From 87 Cents",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-sets-1-quarterly-193425719.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-27",
-          "material": false
-        },
-        {
-          "title": "Mastercard Just Raised Its Quarterly Dividend to $1 but Visa Is Growing Its Payout Faster",
-          "link": "https://247wallst.com/investing/2026/12/27/mastercard-just-raised-its-quarterly-dividend-to-1-but-visa-is-growing-its-payout-faster/?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-27",
+          "published": "2026-12-30",
           "material": true
         },
         {
-          "title": "What Mastercard (MA) Doubters Overlooked",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-doubters-overlooked-130838483.html?.tsrc=rss",
+          "title": "Interactive Brokers vs. Mastercard: Which Financial Firm Has the Stronger Revenue Trend?",
+          "link": "https://www.fool.com/coverage/charts/2026/12/30/interactive-brokers-vs-mastercard-which-financial-firm-has-the-stronger-revenue-trend/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-26",
+          "published": "2026-12-30",
+          "material": false
+        },
+        {
+          "title": "WEX vs. MA: Which Stock Is the Better Value Option?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wex-vs-ma-stock-better-154002906.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-30",
           "material": false
         }
       ],
@@ -200,24 +200,38 @@
       "name": "Microsoft",
       "items": [
         {
-          "title": "Microsoft Stock: Azure's Lead Over Google Cloud Shrinks to $2.5 Billion",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-azures-lead-over-210832117.html?.tsrc=rss",
+          "title": "What Is Microsoft (MSFT) Signaling With Mustafa Suleyman’s 15 AI Predictions?",
+          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-signaling-mustafa-suleyman-010955633.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "published": "2026-12-31",
           "material": false
         },
         {
-          "title": "How Deep Could Microsoft Stock's Next Fall Go?",
-          "link": "https://www.trefis.com/stock/msft/articles/639697/how-deep-could-microsoft-stock-s-next-fall-go/2026-12-29?.tsrc=rss",
+          "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
+          "link": "https://www.fool.com/investing/2026/12/30/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up/?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "published": "2026-12-30",
           "material": false
         },
         {
-          "title": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
-          "link": "https://247wallst.com/investing/2026/12/29/microsoft-turned-1000-into-more-than-7300-in-10-years-before-counting-dividends/?.tsrc=rss",
+          "title": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
+          "link": "https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "published": "2026-12-30",
+          "material": false
+        },
+        {
+          "title": "Opinion: Anthropic “Is Going to Be Worth More” Than OpenAI, per Scott Galloway. Microsoft Holds the Weaker Stake",
+          "link": "https://www.tikr.com/blog/opinion-anthropic-is-going-to-be-worth-more-than-openai-per-scott-galloway-microsoft-holds-the-weaker-stake?ref=yahoofinance&tlnk=yf-261230-m9crfgmh&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-30",
+          "material": false
+        },
+        {
+          "title": "Microsoft’s AI Monetization Push Is Gaining Momentum. Hedge Funds Are Taking Notice",
+          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-ai-monetization-push-gaining-202211339.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "published": "2026-12-30",
           "material": false
         }
       ],
@@ -225,15 +239,7 @@
     },
     {
       "name": "Mowi",
-      "items": [
-        {
-          "title": "Mowi (OB:MOWI) Stock Looks Fully Priced On Its Earnings Story",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mowi-ob-mowi-stock-looks-171936550.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-09",
-          "material": false
-        }
-      ],
+      "items": [],
       "material": false
     },
     {
@@ -307,38 +313,17 @@
       "name": "Visa",
       "items": [
         {
-          "title": "Own Visa? Mastercard Leans Less On US Shoppers",
-          "link": "https://www.trefis.com/stock/v/articles/639939/own-visa-mastercard-leans-less-on-us-shoppers/2026-12-29?.tsrc=rss",
+          "title": "Missed Visa (V)'s Rally? What Holders Had To Believe",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/missed-visa-v-rally-holders-080904223.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "published": "2026-12-30",
           "material": false
         },
         {
-          "title": "GTA VI Hype vs. Real Cash Flow: Own Take-Two Interactive or Hide in Visa’s Tollbooth?",
-          "link": "https://247wallst.com/investing/2026/12/29/gta-vi-hype-vs-real-cash-flow-own-take-two-interactive-or-hide-in-visas-tollbooth/?.tsrc=rss",
+          "title": "Visa Destinations Thailand Brings New Cardholder Experiences to Chiang Mai",
+          "link": "https://finance.yahoo.com/small-business/articles/visa-destinations-thailand-brings-cardholder-021300849.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "published": "2026-12-29",
-          "material": false
-        },
-        {
-          "title": "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-125500880.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-29",
-          "material": false
-        },
-        {
-          "title": "Halan taps Modupay to roll out Visa prepaid cards in Egypt",
-          "link": "https://www.electronicpaymentsinternational.com/news/halan-taps-modupay-to-roll-out-visa-prepaid-cards-in-egypt/?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-29",
-          "material": false
-        },
-        {
-          "title": "Freedom Holding's Bank Receives Five Visa Awards for Card Issuance, Tokenization and Cross-Border Payments",
-          "link": "https://finance.yahoo.com/markets/currencies/articles/freedom-holdings-bank-receives-five-094200706.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "published": "2026-12-29",
+          "published": "2026-12-30",
           "material": false
         }
       ],

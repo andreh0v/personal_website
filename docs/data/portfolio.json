@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T02:06:38.846653+00:00",
+  "generated_at": "2026-12-31T01:52:49.586198+00:00",
   "composition": [
     {
       "label": "KLP AksjeGlobal Indeks P",
-      "pct": 23.77,
+      "pct": 23.84,
       "kind": "fund"
     },
     {
       "label": "BSU",
-      "pct": 13.86,
+      "pct": 13.85,
       "kind": "cash"
     },
     {
@@ -18,7 +18,7 @@
     },
     {
       "label": "Amazon.com",
-      "pct": 7.98,
+      "pct": 7.94,
       "kind": "exchange_traded"
     },
     {
@@ -39,12 +39,12 @@
     },
     {
       "label": "Visa",
-      "pct": 5.0,
+      "pct": 4.98,
       "kind": "exchange_traded"
     },
     {
       "label": "ASML Holding",
-      "pct": 4.65,
+      "pct": 4.62,
       "kind": "exchange_traded"
     },
     {
@@ -59,33 +59,33 @@
       ]
     },
     {
-      "label": "Alphabet A",
-      "pct": 3.52,
-      "kind": "exchange_traded"
-    },
-    {
       "label": "Nordnet Global Indeks NOK",
       "pct": 3.51,
       "kind": "fund"
     },
     {
+      "label": "Alphabet A",
+      "pct": 3.49,
+      "kind": "exchange_traded"
+    },
+    {
       "label": "Fondsfinans Utbytte B",
-      "pct": 3.31,
+      "pct": 3.34,
       "kind": "fund"
     },
     {
       "label": "KLP AksjeEuropa Indeks N",
-      "pct": 2.55,
+      "pct": 2.56,
       "kind": "fund"
     },
     {
       "label": "Mastercard",
-      "pct": 2.3,
+      "pct": 2.28,
       "kind": "exchange_traded"
     },
     {
       "label": "Microsoft",
-      "pct": 2.07,
+      "pct": 2.08,
       "kind": "exchange_traded"
     },
     {
@@ -100,7 +100,7 @@
     },
     {
       "label": "Dividend funds (each under 2%)",
-      "pct": 1.18,
+      "pct": 1.19,
       "kind": "group",
       "members": [
         "Heimdal Utbytte N"
@@ -119,11 +119,11 @@
     "asset_class": [
       {
         "label": "Equity funds",
-        "pct": 46.3
+        "pct": 46.4
       },
       {
         "label": "Stocks",
-        "pct": 32.9
+        "pct": 32.8
       },
       {
         "label": "Cash and savings",
@@ -137,11 +137,11 @@
     "region": [
       {
         "label": "Global funds",
-        "pct": 49.6
+        "pct": 49.7
       },
       {
         "label": "US",
-        "pct": 26.3
+        "pct": 26.2
       },
       {
         "label": "Norway",
@@ -159,7 +159,7 @@
     "sector": [
       {
         "label": "Diversified funds",
-        "pct": 44.2
+        "pct": 44.3
       },
       {
         "label": "Technology",
@@ -196,90 +196,90 @@
       "name": "Amazon.com",
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 9.63,
-      "unrealized_gain_pct": 25.16,
-      "one_year_return_pct": 17.93,
+      "pct_of_portfolio": 9.58,
+      "unrealized_gain_pct": 24.7,
+      "one_year_return_pct": 17.94,
       "as_of": null
     },
     {
       "name": "Visa",
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 6.04,
-      "unrealized_gain_pct": 41.82,
-      "one_year_return_pct": 27.0,
+      "pct_of_portfolio": 6.01,
+      "unrealized_gain_pct": 41.21,
+      "one_year_return_pct": 26.87,
       "as_of": null
     },
     {
       "name": "Alphabet A",
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 4.25,
-      "unrealized_gain_pct": 77.56,
-      "one_year_return_pct": -7.14,
+      "pct_of_portfolio": 4.21,
+      "unrealized_gain_pct": 76.12,
+      "one_year_return_pct": -8.78,
       "as_of": null
     },
     {
       "name": "Mastercard",
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 2.77,
-      "unrealized_gain_pct": 31.3,
-      "one_year_return_pct": 18.49,
+      "pct_of_portfolio": 2.75,
+      "unrealized_gain_pct": 30.56,
+      "one_year_return_pct": 18.85,
       "as_of": null
     },
     {
       "name": "Microsoft",
       "type": "exchange_traded",
       "account": "Aksje- og fondskonto",
-      "pct_of_portfolio": 2.5,
-      "unrealized_gain_pct": 17.77,
-      "one_year_return_pct": -4.07,
+      "pct_of_portfolio": 2.51,
+      "unrealized_gain_pct": 18.34,
+      "one_year_return_pct": -4.51,
       "as_of": null
     },
     {
       "name": "ASML Holding",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 5.61,
-      "unrealized_gain_pct": 80.23,
-      "one_year_return_pct": 31.08,
+      "pct_of_portfolio": 5.58,
+      "unrealized_gain_pct": 79.51,
+      "one_year_return_pct": 29.38,
       "as_of": null
     },
     {
       "name": "Protector Forsikring",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 1.71,
-      "unrealized_gain_pct": 9.67,
-      "one_year_return_pct": 5.36,
+      "pct_of_portfolio": 1.72,
+      "unrealized_gain_pct": 10.4,
+      "one_year_return_pct": 5.97,
       "as_of": null
     },
     {
       "name": "Norbit",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 1.7,
-      "unrealized_gain_pct": 7.8,
-      "one_year_return_pct": 6.83,
+      "pct_of_portfolio": 1.71,
+      "unrealized_gain_pct": 8.65,
+      "one_year_return_pct": 7.79,
       "as_of": null
     },
     {
       "name": "Kongsberg Gruppen",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 1.67,
-      "unrealized_gain_pct": 32.58,
-      "one_year_return_pct": 57.7,
+      "pct_of_portfolio": 1.65,
+      "unrealized_gain_pct": 31.28,
+      "one_year_return_pct": 60.87,
       "as_of": null
     },
     {
       "name": "V\u00e5r Energi",
       "type": "exchange_traded",
       "account": "ASK",
-      "pct_of_portfolio": 1.04,
-      "unrealized_gain_pct": 38.16,
-      "one_year_return_pct": 59.63,
+      "pct_of_portfolio": 1.03,
+      "unrealized_gain_pct": 37.56,
+      "one_year_return_pct": 59.27,
       "as_of": null
     },
     {
@@ -287,8 +287,8 @@
       "type": "exchange_traded",
       "account": "ASK",
       "pct_of_portfolio": 1.01,
-      "unrealized_gain_pct": 19.67,
-      "one_year_return_pct": -2.23,
+      "unrealized_gain_pct": 19.78,
+      "one_year_return_pct": -3.36,
       "as_of": null
     },
     {
@@ -296,8 +296,8 @@
       "type": "exchange_traded",
       "account": "ASK",
       "pct_of_portfolio": 0.78,
-      "unrealized_gain_pct": 12.41,
-      "one_year_return_pct": 19.93,
+      "unrealized_gain_pct": 12.58,
+      "one_year_return_pct": 21.73,
       "as_of": null
     },
     {
@@ -305,8 +305,8 @@
       "type": "exchange_traded",
       "account": "ASK",
       "pct_of_portfolio": 0.49,
-      "unrealized_gain_pct": 11.64,
-      "one_year_return_pct": -8.6,
+      "unrealized_gain_pct": 11.35,
+      "one_year_return_pct": -7.65,
       "as_of": null
     },
     {
@@ -314,8 +314,8 @@
       "type": "exchange_traded",
       "account": "ASK",
       "pct_of_portfolio": 0.28,
-      "unrealized_gain_pct": 39.36,
-      "one_year_return_pct": 44.48,
+      "unrealized_gain_pct": 38.03,
+      "one_year_return_pct": 45.94,
       "as_of": null
     },
     {
@@ -323,8 +323,8 @@
       "type": "exchange_traded",
       "account": "ASK",
       "pct_of_portfolio": 0.24,
-      "unrealized_gain_pct": 16.74,
-      "one_year_return_pct": -6.12,
+      "unrealized_gain_pct": 17.02,
+      "one_year_return_pct": -7.57,
       "as_of": null
     },
     {
@@ -332,44 +332,44 @@
       "type": "fund",
       "account": "Fondskonto",
       "pct_of_portfolio": 13.64,
-      "unrealized_gain_pct": 38.2,
-      "one_year_return_pct": 10.16,
+      "unrealized_gain_pct": 38.33,
+      "one_year_return_pct": 10.85,
       "as_of": null
     },
     {
       "name": "Fondsfinans Utbytte B",
       "type": "fund",
       "account": "Fondskonto",
-      "pct_of_portfolio": 4.0,
-      "unrealized_gain_pct": 57.46,
-      "one_year_return_pct": 23.47,
+      "pct_of_portfolio": 4.03,
+      "unrealized_gain_pct": 59.1,
+      "one_year_return_pct": 24.11,
       "as_of": null
     },
     {
       "name": "KLP AksjeEuropa Indeks N",
       "type": "fund",
       "account": "Fondskonto",
-      "pct_of_portfolio": 3.08,
-      "unrealized_gain_pct": 12.37,
-      "one_year_return_pct": 3.1,
+      "pct_of_portfolio": 3.09,
+      "unrealized_gain_pct": 12.89,
+      "one_year_return_pct": 3.83,
       "as_of": null
     },
     {
       "name": "Heimdal Utbytte N",
       "type": "fund",
       "account": "Fondskonto",
-      "pct_of_portfolio": 1.42,
-      "unrealized_gain_pct": 10.0,
-      "one_year_return_pct": 21.08,
+      "pct_of_portfolio": 1.44,
+      "unrealized_gain_pct": 11.47,
+      "one_year_return_pct": 22.12,
       "as_of": null
     },
     {
       "name": "SpareBank 1 Verden Verdi N",
       "type": "fund",
       "account": "Fondskonto",
-      "pct_of_portfolio": 0.8,
-      "unrealized_gain_pct": 2.23,
-      "one_year_return_pct": 20.08,
+      "pct_of_portfolio": 0.81,
+      "unrealized_gain_pct": 2.77,
+      "one_year_return_pct": 20.05,
       "as_of": null
     },
     {
@@ -377,8 +377,8 @@
       "type": "fund",
       "account": "H\u00f8yrentekonto",
       "pct_of_portfolio": 1.94,
-      "unrealized_gain_pct": 4.14,
-      "one_year_return_pct": 8.22,
+      "unrealized_gain_pct": 4.42,
+      "one_year_return_pct": 8.35,
       "as_of": null
     },
     {
@@ -386,8 +386,8 @@
       "type": "fund",
       "account": "H\u00f8yrentekonto",
       "pct_of_portfolio": 1.34,
-      "unrealized_gain_pct": -0.48,
-      "one_year_return_pct": 4.07,
+      "unrealized_gain_pct": -0.62,
+      "one_year_return_pct": 3.66,
       "as_of": null
     },
     {
@@ -395,8 +395,8 @@
       "type": "fund",
       "account": "H\u00f8yrentekonto",
       "pct_of_portfolio": 0.95,
-      "unrealized_gain_pct": 3.17,
-      "one_year_return_pct": 5.75,
+      "unrealized_gain_pct": 3.28,
+      "one_year_return_pct": 5.77,
       "as_of": null
     },
     {
@@ -404,8 +404,8 @@
       "type": "fund",
       "account": "H\u00f8yrentekonto",
       "pct_of_portfolio": 0.2,
-      "unrealized_gain_pct": 6.35,
-      "one_year_return_pct": 6.68,
+      "unrealized_gain_pct": 6.48,
+      "one_year_return_pct": 6.67,
       "as_of": null
     },
     {
@@ -413,17 +413,17 @@
       "type": "fund",
       "account": "IPS",
       "pct_of_portfolio": 4.24,
-      "unrealized_gain_pct": 3.63,
-      "one_year_return_pct": 5.35,
+      "unrealized_gain_pct": 3.84,
+      "one_year_return_pct": 6.07,
       "as_of": null
     },
     {
       "name": "KLP AksjeGlobal Indeks P",
       "type": "fund",
       "account": "DNB",
-      "pct_of_portfolio": 28.69,
-      "unrealized_gain_pct": 3.96,
-      "one_year_return_pct": 6.23,
+      "pct_of_portfolio": 28.77,
+      "unrealized_gain_pct": 4.36,
+      "one_year_return_pct": 6.99,
       "as_of": null
     }
   ],
@@ -543,51 +543,51 @@
   "lookthrough": [
     {
       "label": "Amazon.com",
-      "pct": 8.81,
+      "pct": 8.78,
       "kind": "company",
-      "direct_pct": 7.98,
-      "via_funds_pct": 0.83
+      "direct_pct": 7.94,
+      "via_funds_pct": 0.84
     },
     {
       "label": "Alphabet (A and C shares)",
-      "pct": 5.6,
+      "pct": 5.57,
       "kind": "company",
-      "direct_pct": 3.52,
+      "direct_pct": 3.49,
       "via_funds_pct": 2.08
     },
     {
       "label": "ASML Holding",
-      "pct": 5.01,
+      "pct": 4.99,
       "kind": "company",
-      "direct_pct": 4.65,
+      "direct_pct": 4.62,
       "via_funds_pct": 0.36
     },
     {
       "label": "Visa",
-      "pct": 5.0,
+      "pct": 4.98,
       "kind": "company",
-      "direct_pct": 5.0,
+      "direct_pct": 4.98,
       "via_funds_pct": 0.0
     },
     {
       "label": "Microsoft",
-      "pct": 4.31,
+      "pct": 4.33,
       "kind": "company",
-      "direct_pct": 2.07,
+      "direct_pct": 2.08,
       "via_funds_pct": 2.25
     },
     {
       "label": "Apple",
-      "pct": 2.7,
+      "pct": 2.71,
       "kind": "company",
       "direct_pct": 0.0,
-      "via_funds_pct": 2.7
+      "via_funds_pct": 2.71
     },
     {
       "label": "Mastercard",
-      "pct": 2.3,
+      "pct": 2.28,
       "kind": "company",
-      "direct_pct": 2.3,
+      "direct_pct": 2.28,
       "via_funds_pct": 0.0
     },
     {
@@ -599,26 +599,26 @@
     },
     {
       "label": "Protector Forsikring",
-      "pct": 1.6,
+      "pct": 1.61,
       "kind": "company",
-      "direct_pct": 1.41,
+      "direct_pct": 1.42,
       "via_funds_pct": 0.18
     },
     {
       "label": "Kongsberg Gruppen",
-      "pct": 1.58,
+      "pct": 1.57,
       "kind": "company",
-      "direct_pct": 1.38,
+      "direct_pct": 1.37,
       "via_funds_pct": 0.2
     },
     {
       "label": "Other companies (outside top 10)",
-      "pct": 11.32,
+      "pct": 11.35,
       "kind": "group"
     },
     {
       "label": "Rest of equity funds (beyond each fund's top 10)",
-      "pct": 28.75,
+      "pct": 28.84,
       "kind": "group"
     },
     {
@@ -628,7 +628,7 @@
     },
     {
       "label": "BSU",
-      "pct": 13.86,
+      "pct": 13.85,
       "kind": "cash"
     },
     {
@@ -719,7 +719,7 @@
       }
     ]
   },
-  "blended_unrealized_return_pct": 21.3,
+  "blended_unrealized_return_pct": 21.42,
   "performance": {
     "as_of": "2026-12-19",
     "source": "Nordnet portfolio report (time-weighted)",
