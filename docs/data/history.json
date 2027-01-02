@@ -337,6 +337,10 @@
   },
   {
     "date": "2027-01-01",
+    "unrealized_return_pct": "20.76"
+  },
+  {
+    "date": "2027-01-02",
     "unrealized_return_pct": 20.76
   }
 ]
